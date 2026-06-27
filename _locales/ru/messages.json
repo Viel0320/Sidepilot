@@ -1,0 +1,587 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "Сфокусированное рабочее пространство боковой панели Chrome для заметок к страницам и быстрых фрагментов."
+  },
+  "actionDefaultTitle": {
+    "message": "Открыть SidePilot"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "Переключить боковую панель SidePilot"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "Сохранить выделенный текст текущей страницы"
+  },
+  "bookmarkRailLabel": {
+    "message": "Панель закладок"
+  },
+  "addBookmark": {
+    "message": "Добавить закладку"
+  },
+  "allBookmarks": {
+    "message": "Все закладки"
+  },
+  "toolsMenu": {
+    "message": "Меню инструментов"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "languageMenuTitle": {
+    "message": "Язык"
+  },
+  "languageAuto": {
+    "message": "Авто"
+  },
+  "languageZhCn": {
+    "message": "Китайский упрощенный"
+  },
+  "languageZhHk": {
+    "message": "Китайский традиционный (Гонконг)"
+  },
+  "languageZhTw": {
+    "message": "Китайский традиционный (Тайвань)"
+  },
+  "languageEn": {
+    "message": "Английский"
+  },
+  "languageJa": {
+    "message": "Японский"
+  },
+  "languageFr": {
+    "message": "Французский"
+  },
+  "languageDe": {
+    "message": "Немецкий"
+  },
+  "languageRu": {
+    "message": "Русский"
+  },
+  "languageEs": {
+    "message": "Испанский"
+  },
+  "languagePt": {
+    "message": "Португальский"
+  },
+  "closeCurrentPage": {
+    "message": "Закрыть текущую страницу"
+  },
+  "reload": {
+    "message": "Перезагрузить"
+  },
+  "copyLink": {
+    "message": "Копировать ссылку"
+  },
+  "openMainWindow": {
+    "message": "Открыть в главном окне"
+  },
+  "toggleUaDesktop": {
+    "message": "Переключить на настольный режим"
+  },
+  "toggleUaMobile": {
+    "message": "Переключить на мобильный режим"
+  },
+  "diagnose": {
+    "message": "Диагностика"
+  },
+  "configureShortcuts": {
+    "message": "Быстрые клавиши"
+  },
+  "linkPreview": {
+    "message": "Предпросмотр ссылки"
+  },
+  "waitingForLink": {
+    "message": "Ожидание ссылки"
+  },
+  "dropLink": {
+    "message": "Перетащите ссылку"
+  },
+  "supportHttpHttps": {
+    "message": "Поддерживаются страницы http и https"
+  },
+  "dropMessageDefault": {
+    "message": "Перетащите веб-ссылку сюда. Если она корректна, она откроется в боковой панели."
+  },
+  "mobile": {
+    "message": "Мобильный"
+  },
+  "desktop": {
+    "message": "Настольный"
+  },
+  "viewerModeTitleDefault": {
+    "message": "Текущий режим User-Agent"
+  },
+  "mobileUaTitle": {
+    "message": "Сейчас страницы запрашиваются с мобильным User-Agent"
+  },
+  "desktopUaTitle": {
+    "message": "Сейчас страницы запрашиваются с настольным User-Agent"
+  },
+  "linkViewerWindowTitle": {
+    "message": "Окно предпросмотра ссылки"
+  },
+  "pageNote": {
+    "message": "Заметка к странице"
+  },
+  "autoSave": {
+    "message": "Автосохранение"
+  },
+  "notePlaceholder": {
+    "message": "Записывайте решения, задачи или идеи"
+  },
+  "captureSelection": {
+    "message": "Сохранить выделение"
+  },
+  "saveAsItem": {
+    "message": "Сохранить как элемент"
+  },
+  "captures": {
+    "message": "Сборник"
+  },
+  "searchCaptures": {
+    "message": "Искать в сборнике"
+  },
+  "searchPlaceholder": {
+    "message": "Поиск по заголовку, ссылке или содержимому"
+  },
+  "open": {
+    "message": "Открыть"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "editBookmark": {
+    "message": "Изменить закладку"
+  },
+  "deleteBookmark": {
+    "message": "Удалить закладку"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "bookmarkName": {
+    "message": "Название закладки"
+  },
+  "bookmarkUrl": {
+    "message": "Ссылка"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "Оставьте пустым для автоопределения"
+  },
+  "confirmAdd": {
+    "message": "Подтвердить добавление"
+  },
+  "loadingDiagnosis": {
+    "message": "Загрузка диагностики"
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "waitingDiagnosis": {
+    "message": "Ожидание диагностики"
+  },
+  "saved": {
+    "message": "Сохранено"
+  },
+  "saving": {
+    "message": "Сохранение"
+  },
+  "savedNewItem": {
+    "message": "Новый элемент сохранен"
+  },
+  "capturing": {
+    "message": "Сохранение выделения"
+  },
+  "selectedTextSaved": {
+    "message": "Выделенный текст сохранен"
+  },
+  "noCopyableLink": {
+    "message": "Нет ссылки для копирования"
+  },
+  "linkCopied": {
+    "message": "Ссылка скопирована"
+  },
+  "copyFailed": {
+    "message": "Не удалось скопировать"
+  },
+  "noContent": {
+    "message": "Нет содержимого"
+  },
+  "savedAsItem": {
+    "message": "Сохранено как элемент"
+  },
+  "saveChanges": {
+    "message": "Сохранить изменения"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "Можно ввести только ссылку. Заголовок и значок будут получены автоматически."
+  },
+  "editBookmarkHint": {
+    "message": "Редактируется существующая закладка. После сохранения ее положение на панели закладок сохранится."
+  },
+  "savingBookmarkEdit": {
+    "message": "Сохранение изменений закладки."
+  },
+  "addingBookmark": {
+    "message": "Добавление закладки."
+  },
+  "fetchingBookmarkMeta": {
+    "message": "Получение заголовка страницы и значка."
+  },
+  "bookmarkUpdated": {
+    "message": "Закладка обновлена"
+  },
+  "bookmarkAdded": {
+    "message": "Закладка добавлена"
+  },
+  "autoFetchFailed": {
+    "message": "Автоматическое получение не удалось: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "Открытие закладки"
+  },
+  "bookmarkOpened": {
+    "message": "Закладка открыта"
+  },
+  "noOpenPage": {
+    "message": "Нет открытой страницы"
+  },
+  "diagnosingCurrentPage": {
+    "message": "Диагностика текущей страницы..."
+  },
+  "diagnosisComplete": {
+    "message": "Диагностика завершена"
+  },
+  "diagnosisFailed": {
+    "message": "Диагностика не удалась"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "Диагностика не удалась: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "Переключено на мобильный режим"
+  },
+  "switchedDesktop": {
+    "message": "Переключено на настольный режим"
+  },
+  "ready": {
+    "message": "Готово"
+  },
+  "webpage": {
+    "message": "Веб-страница"
+  },
+  "yes": {
+    "message": "Да"
+  },
+  "no": {
+    "message": "Нет"
+  },
+  "hit": {
+    "message": "Совпало"
+  },
+  "miss": {
+    "message": "Не совпало"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "Запрошенный URL"
+  },
+  "diagnosisFinalUrl": {
+    "message": "Итоговый URL"
+  },
+  "diagnosisRawIframe": {
+    "message": "Белый список raw iframe"
+  },
+  "diagnosisStatus": {
+    "message": "Статус"
+  },
+  "diagnosisSuccess": {
+    "message": "Успех"
+  },
+  "diagnosisRedirected": {
+    "message": "Переадресовано"
+  },
+  "diagnosisElapsed": {
+    "message": "Время"
+  },
+  "diagnosisTitle": {
+    "message": "Заголовок"
+  },
+  "diagnosisError": {
+    "message": "Ошибка"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "Ключевые заголовки ответа (сырой ответ диагностического fetch, не обязательно ответ, измененный для iframe):"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- Ключевые заголовки ответа не прочитаны"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "Риски встраивания:"
+  },
+  "diagnosisDnr": {
+    "message": "Диагностика совпадений DNR:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "Наблюдения запросов документов:"
+  },
+  "diagnosisSuggestion": {
+    "message": "Рекомендация:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- Автоматических рекомендаций нет"
+  },
+  "diagnosisSessionRules": {
+    "message": "Текущие правила сеанса:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- Правила сеанса SidePilot не найдены"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- Этот адрес находится в белом списке raw iframe. SidePilot пропустит изменение заголовков ограничений встраивания; выбранный мобильный/настольный UA все равно применяется."
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- Эта диагностика наблюдала только диагностический fetch/xmlhttprequest и не увидела document-запросы iframe main_frame/sub_frame. Откройте или перезагрузите страницу и выполните диагностику снова."
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- Этот сайт может загружать состояние входа через Service Worker. Добавьте или измените этот сайт как закладку, задайте режим открытия Перезагрузка без SW и откройте его снова."
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- Запросы документов и правила совместимости встраивания совпали. Если страница все еще пустая, сначала проверьте скрипты сайта, API состояния входа или последующую загрузку ресурсов."
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- Не удалось прочитать совпадения правил$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- Недавно совпавшие правила SidePilot: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- Недавних совпадений правил SidePilot не обнаружено"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- Правило совместимости встраивания: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- Правило мобильного UA: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- Проверка с: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- Недавние совпавшие запросы:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- События onRuleMatchedDebug не получены. Возможно, страница еще не перезагружена или текущий браузер не предоставляет события отладки."
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- Ошибка чтения: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- Запросы документов того же источника не наблюдались"
+  },
+  "dropCheckLink": {
+    "message": "Отпустите, чтобы проверить корректность ссылки."
+  },
+  "dropReplaceCurrent": {
+    "message": "Можно перетащить новую ссылку, чтобы заменить текущую страницу."
+  },
+  "invalidLink": {
+    "message": "Некорректная ссылка"
+  },
+  "releaseToOpenLink": {
+    "message": "Отпустите, чтобы открыть ссылку"
+  },
+  "openingNewLink": {
+    "message": "Открытие новой ссылки"
+  },
+  "newLinkOpened": {
+    "message": "Новая ссылка открыта"
+  },
+  "openFailed": {
+    "message": "Не удалось открыть"
+  },
+  "dropInPreviewOnly": {
+    "message": "Перетащите ссылку в область предпросмотра ссылки."
+  },
+  "preparingOpen": {
+    "message": "Подготовка к открытию"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "Обработка типичных ограничений встраивания и загрузка страницы."
+  },
+  "opening": {
+    "message": "Открытие"
+  },
+  "stillLoading": {
+    "message": "Все еще загружается"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "Если страница долго остается пустой, целевой сайт все еще может блокировать стороннее встраивание. Можно открыть ее в новой вкладке."
+  },
+  "rawIframeOpening": {
+    "message": "Этот сайт находится в белом списке raw iframe и открывается без изменения заголовков ограничений встраивания."
+  },
+  "legalOpening": {
+    "message": "Ссылка корректна и открывается в боковой панели. Некоторые сайты все еще могут блокировать встраивание скриптами."
+  },
+  "staleWorkerFallback": {
+    "message": "Фоновая часть расширения все еще старой версии. Перезагрузите расширение на chrome://extensions/. Пока выполняется попытка открыть напрямую."
+  },
+  "restored": {
+    "message": "Восстановлено"
+  },
+  "restoreHint": {
+    "message": "Восстановлена последняя открытая ссылка. Некоторые сайты все еще могут блокировать встраивание скриптами."
+  },
+  "restoreFailed": {
+    "message": "Не удалось восстановить"
+  },
+  "closedPage": {
+    "message": "Текущая страница закрыта"
+  },
+  "refreshed": {
+    "message": "Перезагружено"
+  },
+  "refreshFailed": {
+    "message": "Не удалось перезагрузить"
+  },
+  "noPage": {
+    "message": "Нет страницы"
+  },
+  "reloading": {
+    "message": "Перезагрузка"
+  },
+  "opened": {
+    "message": "Открыто"
+  },
+  "loadComplete": {
+    "message": "Загрузка завершена"
+  },
+  "loadCompleteHint": {
+    "message": "Область просмотра получила сигнал завершения загрузки. Если содержимое все еще пустое, обычно скрипты сайта, состояние входа или домен после переадресации продолжают блокировать встраивание."
+  },
+  "validationNoLink": {
+    "message": "Ссылка не прочитана. Перетащите ссылку на веб-страницу."
+  },
+  "validationLinkTooLong": {
+    "message": "Ссылка слишком длинная для безопасного открытия."
+  },
+  "validationBadFormat": {
+    "message": "Неверный формат ссылки. Проверьте, что это полный URL."
+  },
+  "validationHttpOnly": {
+    "message": "Поддерживаются только ссылки http или https."
+  },
+  "validationNoHostname": {
+    "message": "В ссылке отсутствует корректное имя хоста."
+  },
+  "validationNoCredentials": {
+    "message": "Ссылки с именами пользователей или паролями не поддерживаются."
+  },
+  "ariaOpenBookmark": {
+    "message": "Открыть закладку: $title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "Совпадений нет"
+  },
+  "emptyNoCaptures": {
+    "message": "Сохраненных элементов пока нет"
+  },
+  "noteKind": {
+    "message": "Заметка"
+  },
+  "noSource": {
+    "message": "Нет источника"
+  },
+  "operationFailed": {
+    "message": "Операция не удалась"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "Разрешите доступ к данным браузера, чтобы использовать No SW reload."
+  },
+  "contextMenuCaptureSelection": {
+    "message": "Сохранить выделение в SidePilot"
+  },
+  "selectionCaptureBlocked": {
+    "message": "Текущая страница не разрешает расширению сохранять выделение."
+  },
+  "noSelectedText": {
+    "message": "На текущей странице нет выделенного текста."
+  },
+  "untitledPage": {
+    "message": "Безымянная страница"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "Открывать в главном окне"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "Перезагрузка без SW"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "Открыть в боковом окне"
+  },
+  "openedInSideWindow": {
+    "message": "Открыто в боковом окне."
+  },
+  "requestTimeout": {
+    "message": "Время запроса истекло"
+  },
+  "bookmarkOpenMode": {
+    "message": "Режим открытия"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "Открывать на боковой панели"
+  },
+  "bookmarkUaMode": {
+    "message": "Режим UA"
+  },
+  "bookmarkDragFilled": {
+    "message": "Ссылка обнаружена и успешно заполнена."
+  }
+}

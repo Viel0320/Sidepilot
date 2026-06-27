@@ -1,0 +1,70 @@
+name: Manual Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      prerelease:
+        description: 'Mark this GitHub Release as a prerelease'
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    name: Build dist and publish release
+    runs-on: ubuntu-latest
+
+    steps:
+      # Source Checkout (Build the release from the manually selected workflow ref so maintainers control the exact commit being packaged.)
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Node Runtime Setup (Use a stable Node version compatible with the package engine and cache npm downloads for repeat manual releases.)
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      # Dependency Install (Use the lockfile as the release dependency contract so packaged artifacts are reproducible.)
+      - name: Install dependencies
+        run: npm ci
+
+      # Release Verification Build (Run the full project gate before packaging so the release asset has already passed syntax, manifest, locale, and dist checks.)
+      - name: Verify extension package
+        run: npm run verify
+
+      # Release Version Metadata (Read the canonical release version from the repository root so manual releases do not drift from documented source state.)
+      - name: Prepare release metadata
+        id: release
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="$(tr -d '[:space:]' < VERSION)"
+          TAG="v${VERSION}"
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          echo "asset=sidepilot-${TAG}.zip" >> "$GITHUB_OUTPUT"
+
+      # Release Archive Package (Compress the generated dist directory with the dist folder preserved at the archive root.)
+      - name: Package dist zip
+        run: zip -r "${{ steps.release.outputs.asset }}" dist
+
+      # GitHub Release Publish (Create the release only from manual dispatch input and attach the verified extension zip.)
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          PRERELEASE_FLAG=""
+          if [ "${{ inputs.prerelease }}" = "true" ]; then
+            PRERELEASE_FLAG="--prerelease"
+          fi
+          gh release create "${{ steps.release.outputs.tag }}" "${{ steps.release.outputs.asset }}" \
+            --target "${{ github.sha }}" \
+            --title "SidePilot ${{ steps.release.outputs.tag }}" \
+            --notes "Verified SidePilot extension package ${{ steps.release.outputs.tag }} built from ${{ github.sha }}." \
+            $PRERELEASE_FLAG

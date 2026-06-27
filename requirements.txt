@@ -1,0 +1,10 @@
+# Runtime Dependencies (The packaged Chrome extension has no npm runtime packages; browser APIs and bundled project code are the runtime surface.)
+
+# Development Dependency: Chrome Extension Vite Plugin (Provides CRXJS development-server integration, extension reload, and HMR support.)
+@crxjs/vite-plugin@^2.4.0
+
+# Development Dependency: TypeScript Compiler (Type-checks migrated src/domain modules before development serving and production packaging.)
+typescript@^6.0.3
+
+# Development Dependency: Vite Build Tool (Bundles deterministic Manifest V3 extension entrypoints and runs the development server.)
+vite@^8.0.16

@@ -1,0 +1,589 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "專為頁面筆記與快速擷取打造的 Chrome 側邊欄工作區。"
+  },
+  "actionDefaultTitle": {
+    "message": "開啟 SidePilot"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "切換 SidePilot 側邊欄"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "儲存目前頁面選取的文字"
+  },
+  "bookmarkRailLabel": {
+    "message": "書籤切換列"
+  },
+  "addBookmark": {
+    "message": "新增書籤"
+  },
+  "allBookmarks": {
+    "message": "全部書籤"
+  },
+  "toolsMenu": {
+    "message": "工具選單"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "languageMenuTitle": {
+    "message": "語言"
+  },
+  "languageAuto": {
+    "message": "自動"
+  },
+  "languageZhCn": {
+    "message": "簡體中文"
+  },
+  "languageZhHk": {
+    "message": "繁體中文（香港）"
+  },
+  "languageZhTw": {
+    "message": "繁體中文（台灣）"
+  },
+  "languageEn": {
+    "message": "英文"
+  },
+  "languageJa": {
+    "message": "日文"
+  },
+  "languageFr": {
+    "message": "法文"
+  },
+  "languageDe": {
+    "message": "德文"
+  },
+  "languageRu": {
+    "message": "俄文"
+  },
+  "languageEs": {
+    "message": "西班牙文"
+  },
+  "languagePt": {
+    "message": "葡萄牙文"
+  },
+  "closeCurrentPage": {
+    "message": "關閉目前頁面"
+  },
+  "reload": {
+    "message": "重新整理"
+  },
+  "copyLink": {
+    "message": "複製連結"
+  },
+  "openMainWindow": {
+    "message": "在主視窗開啟"
+  },
+  "toggleUaDesktop": {
+    "message": "切換為桌面版"
+  },
+  "toggleUaMobile": {
+    "message": "切換為行動版"
+  },
+  "diagnose": {
+    "message": "診斷"
+  },
+  "configureShortcuts": {
+    "message": "快捷鍵設定"
+  },
+  "linkPreview": {
+    "message": "連結側覽"
+  },
+  "waitingForLink": {
+    "message": "等待連結"
+  },
+  "dropLink": {
+    "message": "拖入連結"
+  },
+  "supportHttpHttps": {
+    "message": "支援 http 和 https 頁面"
+  },
+  "dropMessageDefault": {
+    "message": "把網頁連結拖到這裡，驗證後會在側邊欄內開啟。"
+  },
+  "mobile": {
+    "message": "行動版"
+  },
+  "desktop": {
+    "message": "桌面版"
+  },
+  "viewerModeTitleDefault": {
+    "message": "目前 User-Agent 模式"
+  },
+  "mobileUaTitle": {
+    "message": "目前以行動版 User-Agent 請求頁面"
+  },
+  "desktopUaTitle": {
+    "message": "目前以桌面版 User-Agent 請求頁面"
+  },
+  "linkViewerWindowTitle": {
+    "message": "連結側覽視窗"
+  },
+  "pageNote": {
+    "message": "頁面筆記"
+  },
+  "autoSave": {
+    "message": "自動儲存"
+  },
+  "notePlaceholder": {
+    "message": "記錄判斷、待辦或靈感"
+  },
+  "captureSelection": {
+    "message": "擷取選取內容"
+  },
+  "saveAsItem": {
+    "message": "儲存為項目"
+  },
+  "captures": {
+    "message": "收集箱"
+  },
+  "searchCaptures": {
+    "message": "搜尋收集箱"
+  },
+  "searchPlaceholder": {
+    "message": "搜尋標題、連結或內容"
+  },
+  "open": {
+    "message": "開啟"
+  },
+  "delete": {
+    "message": "刪除"
+  },
+  "editBookmark": {
+    "message": "編輯書籤"
+  },
+  "deleteBookmark": {
+    "message": "刪除書籤"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "bookmarkName": {
+    "message": "書籤名稱"
+  },
+  "bookmarkUrl": {
+    "message": "連結"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "留空則自動取得"
+  },
+  "confirmAdd": {
+    "message": "確認新增"
+  },
+  "loadingDiagnosis": {
+    "message": "載入診斷"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "waitingDiagnosis": {
+    "message": "等待診斷"
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "saving": {
+    "message": "儲存中"
+  },
+  "savedNewItem": {
+    "message": "已儲存新項目"
+  },
+  "capturing": {
+    "message": "擷取中"
+  },
+  "selectedTextSaved": {
+    "message": "選取文字已儲存"
+  },
+  "noCopyableLink": {
+    "message": "沒有可複製的連結"
+  },
+  "linkCopied": {
+    "message": "連結已複製"
+  },
+  "copyFailed": {
+    "message": "複製失敗"
+  },
+  "noContent": {
+    "message": "沒有內容"
+  },
+  "savedAsItem": {
+    "message": "已儲存為項目"
+  },
+  "saveChanges": {
+    "message": "儲存修改"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "只填寫連結也可以，標題和圖示會自動取得。"
+  },
+  "editBookmarkHint": {
+    "message": "正在編輯現有書籤，儲存後會保留它在書籤列中的位置。"
+  },
+  "savingBookmarkEdit": {
+    "message": "正在儲存書籤修改。"
+  },
+  "addingBookmark": {
+    "message": "正在新增書籤。"
+  },
+  "fetchingBookmarkMeta": {
+    "message": "正在取得網頁標題和圖示。"
+  },
+  "bookmarkUpdated": {
+    "message": "書籤已更新"
+  },
+  "bookmarkAdded": {
+    "message": "書籤已新增"
+  },
+  "autoFetchFailed": {
+    "message": "自動取得失敗：$message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "正在開啟書籤"
+  },
+  "bookmarkOpened": {
+    "message": "書籤已開啟"
+  },
+  "noOpenPage": {
+    "message": "目前沒有開啟頁面"
+  },
+  "diagnosingCurrentPage": {
+    "message": "正在診斷目前頁面..."
+  },
+  "diagnosisComplete": {
+    "message": "診斷完成"
+  },
+  "diagnosisFailed": {
+    "message": "診斷失敗"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "診斷失敗：$message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "已切換為行動版"
+  },
+  "switchedDesktop": {
+    "message": "已切換為桌面版"
+  },
+  "ready": {
+    "message": "準備就緒"
+  },
+  "webpage": {
+    "message": "網頁"
+  },
+  "yes": {
+    "message": "是"
+  },
+  "no": {
+    "message": "否"
+  },
+  "hit": {
+    "message": "已命中"
+  },
+  "miss": {
+    "message": "未命中"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "請求位址"
+  },
+  "diagnosisFinalUrl": {
+    "message": "最終位址"
+  },
+  "diagnosisRawIframe": {
+    "message": "原樣載入白名單"
+  },
+  "diagnosisStatus": {
+    "message": "狀態"
+  },
+  "diagnosisSuccess": {
+    "message": "成功"
+  },
+  "diagnosisRedirected": {
+    "message": "跳轉"
+  },
+  "diagnosisElapsed": {
+    "message": "耗時"
+  },
+  "diagnosisTitle": {
+    "message": "標題"
+  },
+  "diagnosisError": {
+    "message": "錯誤"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "關鍵回應標頭（診斷 fetch 的原始回應，不代表 iframe 實際載入時已修改後的回應）:"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- 未讀取到關鍵回應標頭"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "嵌入風險:"
+  },
+  "diagnosisDnr": {
+    "message": "DNR 命中診斷:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "文件請求觀測:"
+  },
+  "diagnosisSuggestion": {
+    "message": "建議:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- 暫無自動建議"
+  },
+  "diagnosisSessionRules": {
+    "message": "目前工作階段規則:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- 未發現 SidePilot 工作階段規則"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- 此位址命中原樣載入白名單，SidePilot 會跳過嵌入限制回應標頭修改；使用者選擇的行動版/桌面版 UA 仍會生效。"
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- 本次診斷只觀測到診斷 fetch/xmlhttprequest，沒有觀測到 iframe 的 main_frame/sub_frame 文件請求。請重新開啟或重新整理該頁面後再診斷。"
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- 此網站可能由 Service Worker 接管登入狀態載入。請新增或編輯此網站書籤，將開啟方式設為無 SW 重新載入後再開啟。"
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- 文件請求和去嵌入限制規則已命中；如果頁面仍空白，優先排查網站腳本、登入狀態介面或後續資源載入。"
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- 無法讀取規則命中$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- 最近命中的 SidePilot 規則: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- 最近沒有偵測到 SidePilot 規則命中"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- 去嵌入限制規則: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- 行動版 UA 規則: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- 檢查起點: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- 最近命中請求:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- 未收到 onRuleMatchedDebug 事件，可能是頁面尚未重新載入，或目前瀏覽器未開放偵錯事件。"
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- 讀取失敗: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- 沒有觀測到同源文件請求"
+  },
+  "dropCheckLink": {
+    "message": "放開後會先檢查連結是否合法。"
+  },
+  "dropReplaceCurrent": {
+    "message": "可以繼續拖入新的連結替換目前頁面。"
+  },
+  "invalidLink": {
+    "message": "連結無效"
+  },
+  "releaseToOpenLink": {
+    "message": "放開以開啟連結"
+  },
+  "openingNewLink": {
+    "message": "正在開啟新連結"
+  },
+  "newLinkOpened": {
+    "message": "新連結已開啟"
+  },
+  "openFailed": {
+    "message": "開啟失敗"
+  },
+  "dropInPreviewOnly": {
+    "message": "請把連結拖到連結側覽區域。"
+  },
+  "preparingOpen": {
+    "message": "準備開啟"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "正在處理常見嵌入限制並載入頁面。"
+  },
+  "opening": {
+    "message": "正在開啟"
+  },
+  "stillLoading": {
+    "message": "仍在載入"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "如果頁面長時間空白，可能是目標網站仍阻止第三方嵌入。可用新分頁開啟。"
+  },
+  "rawIframeOpening": {
+    "message": "此網站命中原樣載入白名單，正在不修改嵌入限制回應標頭的情況下開啟。"
+  },
+  "legalOpening": {
+    "message": "連結有效，正在側邊欄內開啟。少數網站仍可能用腳本阻止嵌入。"
+  },
+  "staleWorkerFallback": {
+    "message": "擴充功能背景仍是舊版本：請在 chrome://extensions/ 重新載入擴充功能。目前會先嘗試直接開啟。"
+  },
+  "restored": {
+    "message": "已復原"
+  },
+  "restoreHint": {
+    "message": "已復原上次開啟的連結。少數網站仍可能用腳本阻止嵌入。"
+  },
+  "restoreFailed": {
+    "message": "復原失敗"
+  },
+  "closedPage": {
+    "message": "已關閉目前頁面"
+  },
+  "refreshed": {
+    "message": "已重新整理"
+  },
+  "refreshFailed": {
+    "message": "重新整理失敗"
+  },
+  "noPage": {
+    "message": "沒有頁面"
+  },
+  "reloading": {
+    "message": "正在重新載入"
+  },
+  "opened": {
+    "message": "已開啟"
+  },
+  "loadComplete": {
+    "message": "載入完成"
+  },
+  "loadCompleteHint": {
+    "message": "瀏覽區已收到載入完成訊號。若內容仍為空白，通常是網站腳本、登入狀態或重新導向後的網域繼續阻止嵌入。"
+  },
+  "validationNoLink": {
+    "message": "沒有讀取到連結，請拖入網頁連結。"
+  },
+  "validationLinkTooLong": {
+    "message": "連結過長，無法安全開啟。"
+  },
+  "validationBadFormat": {
+    "message": "連結格式不正確，請檢查是否是完整網址。"
+  },
+  "validationHttpOnly": {
+    "message": "僅支援 http 或 https 連結。"
+  },
+  "validationNoHostname": {
+    "message": "連結缺少有效網域。"
+  },
+  "validationNoCredentials": {
+    "message": "不支援包含帳號或密碼的連結。"
+  },
+  "ariaOpenBookmark": {
+    "message": "開啟書籤：$title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "沒有符合項目"
+  },
+  "emptyNoCaptures": {
+    "message": "暫無收集內容"
+  },
+  "noteKind": {
+    "message": "筆記"
+  },
+  "noSource": {
+    "message": "無來源"
+  },
+  "operationFailed": {
+    "message": "操作失敗"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "需要授予瀏覽資料權限後才能使用無 SW 重新載入。"
+  },
+  "contextMenuCaptureSelection": {
+    "message": "儲存選取內容到 SidePilot"
+  },
+  "selectionCaptureBlocked": {
+    "message": "目前頁面不允許擴充功能擷取選取內容。"
+  },
+  "noSelectedText": {
+    "message": "目前頁面沒有選取文字。"
+  },
+  "untitledPage": {
+    "message": "未命名頁面"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "在主視窗開啟"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "無 SW 重載"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "在獨立視窗開啟",
+    "description": "Label Content Update (Change side window label to independent window to match behavior) - Updated message from '在侧边视窗开启' to '在獨立視窗開啟' to match popup window behavior."
+  },
+  "openedInSideWindow": {
+    "message": "已在獨立視窗開啟。",
+    "description": "Notification Content Update (Change side window state notification to independent window) - Updated message from '已在侧边视窗开启。' to '已在獨立視窗開啟。' to match popup window behavior."
+  },
+  "requestTimeout": {
+    "message": "請求逾時"
+  },
+  "bookmarkOpenMode": {
+    "message": "開啟方式"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "在側邊欄開啟"
+  },
+  "bookmarkUaMode": {
+    "message": "UA 模式"
+  },
+  "bookmarkDragFilled": {
+    "message": "已成功檢測並填入連結。"
+  }
+}

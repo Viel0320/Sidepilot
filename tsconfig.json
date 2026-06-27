@@ -1,0 +1,58 @@
+{
+  // TypeScript Domain Check Boundary (Type-check migrated pure domain modules while Vite consumes their .ts source directly during dev and production builds.)
+  "files": [
+    "src/domain/navigation-policy.ts",
+    "content-scripts/hide-scrollbars.ts",
+    "src/domain/dnr-rule-builder.ts",
+    "src/domain/favicon-utils.ts",
+    "src/entry/service-worker.ts",
+    "src/entry/sidepanel.ts",
+    "src/infrastructure/app-state-repository.ts",
+    "src/sidepanel/sidepanel-app-state-sync.ts",
+    "src/sidepanel/sidepanel-bookmark-dialog-controller.ts",
+    "src/sidepanel/sidepanel-bookmark-records.ts",
+    "src/sidepanel/sidepanel-bookmark-menu-controller.ts",
+    "src/sidepanel/sidepanel-bookmark-recency.ts",
+    "src/sidepanel/sidepanel-bookmark-order.ts",
+    "src/sidepanel/sidepanel-bookmark-rail-drag-controller.ts",
+    "src/sidepanel/sidepanel-bookmark-icon-cache.ts",
+    "src/sidepanel/sidepanel-debounce.ts",
+    "src/sidepanel/sidepanel-diagnosis-formatter.ts",
+    "src/sidepanel/sidepanel-drop-url.ts",
+    "src/sidepanel/sidepanel-i18n.ts",
+    "src/sidepanel/sidepanel-locale-controller.ts",
+    "src/sidepanel/sidepanel-link-drop-controller.ts",
+    "src/sidepanel/sidepanel-navigation-policy-adapter.ts",
+    "src/sidepanel/sidepanel-note-capture.ts",
+    "src/sidepanel/sidepanel-persisted-state.ts",
+    "src/sidepanel/sidepanel-permissions.ts",
+    "src/sidepanel/sidepanel-runtime-errors.ts",
+    "src/sidepanel/sidepanel-runtime-client.ts",
+    "src/sidepanel/sidepanel-settings-menu-controller.ts",
+    "src/sidepanel/sidepanel-startup-migrations.ts",
+    "src/sidepanel/sidepanel-text-utils.ts",
+    "src/sidepanel/sidepanel-viewer-controller.ts",
+    "src/worker/service-worker-message-router.ts",
+    "src/worker/side-panel-rule-leases.ts"
+  ],
+  "compilerOptions": {
+    // Extension Runtime Target (Preserve modern ES module output that matches the current MV3 worker and Side Panel module loading contract.)
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "lib": [
+      "ES2022",
+      "DOM",
+      "WebWorker"
+    ],
+    // Domain Source Contract (Keep migrated TypeScript modules under src/domain so root no longer contains same-name generated JavaScript twins.)
+    "rootDir": ".",
+    "noEmit": true,
+    "noEmitOnError": true,
+    "sourceMap": false,
+    // Domain Type Safety Gate (Turn on strict checks for migrated pure modules while UI and Chrome adapter code remain JavaScript.)
+    "strict": true,
+    "skipLibCheck": true
+  }
+}

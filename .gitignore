@@ -1,0 +1,5 @@
+# Node Dependency Install Cache (Keep downloaded package contents out of source control while package-lock.json records the reproducible dependency graph.)
+node_modules/
+
+# Extension Build Output (Keep generated Vite package artifacts out of source control because they are rebuilt from tracked source and static assets.)
+dist/

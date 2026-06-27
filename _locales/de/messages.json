@@ -1,0 +1,587 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "Ein fokussierter Chrome-Seitenleisten-Arbeitsbereich fur Seitennotizen und schnelle Erfassungen."
+  },
+  "actionDefaultTitle": {
+    "message": "SidePilot offnen"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "SidePilot-Seitenleiste umschalten"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "Ausgewahlten Text der aktuellen Seite speichern"
+  },
+  "bookmarkRailLabel": {
+    "message": "Lesezeichenleiste"
+  },
+  "addBookmark": {
+    "message": "Lesezeichen hinzufugen"
+  },
+  "allBookmarks": {
+    "message": "Alle Lesezeichen"
+  },
+  "toolsMenu": {
+    "message": "Werkzeugmenu"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "languageMenuTitle": {
+    "message": "Sprache"
+  },
+  "languageAuto": {
+    "message": "Auto"
+  },
+  "languageZhCn": {
+    "message": "Vereinfachtes Chinesisch"
+  },
+  "languageZhHk": {
+    "message": "Traditionelles Chinesisch (Hongkong)"
+  },
+  "languageZhTw": {
+    "message": "Traditionelles Chinesisch (Taiwan)"
+  },
+  "languageEn": {
+    "message": "Englisch"
+  },
+  "languageJa": {
+    "message": "Japanisch"
+  },
+  "languageFr": {
+    "message": "Franzosisch"
+  },
+  "languageDe": {
+    "message": "Deutsch"
+  },
+  "languageRu": {
+    "message": "Russisch"
+  },
+  "languageEs": {
+    "message": "Spanisch"
+  },
+  "languagePt": {
+    "message": "Portugiesisch"
+  },
+  "closeCurrentPage": {
+    "message": "Aktuelle Seite schliessen"
+  },
+  "reload": {
+    "message": "Neu laden"
+  },
+  "copyLink": {
+    "message": "Link kopieren"
+  },
+  "openMainWindow": {
+    "message": "Im Hauptfenster offnen"
+  },
+  "toggleUaDesktop": {
+    "message": "Zu Desktop wechseln"
+  },
+  "toggleUaMobile": {
+    "message": "Zu Mobil wechseln"
+  },
+  "diagnose": {
+    "message": "Diagnose"
+  },
+  "configureShortcuts": {
+    "message": "Tastenkombinationen"
+  },
+  "linkPreview": {
+    "message": "Linkvorschau"
+  },
+  "waitingForLink": {
+    "message": "Warte auf Link"
+  },
+  "dropLink": {
+    "message": "Link ablegen"
+  },
+  "supportHttpHttps": {
+    "message": "Unterstutzt http- und https-Seiten"
+  },
+  "dropMessageDefault": {
+    "message": "Legen Sie hier einen Weblink ab. Wenn er gultig ist, wird er in der Seitenleiste geoffnet."
+  },
+  "mobile": {
+    "message": "Mobil"
+  },
+  "desktop": {
+    "message": "Desktop"
+  },
+  "viewerModeTitleDefault": {
+    "message": "Aktueller User-Agent-Modus"
+  },
+  "mobileUaTitle": {
+    "message": "Seiten werden derzeit mit mobilem User-Agent angefordert"
+  },
+  "desktopUaTitle": {
+    "message": "Seiten werden derzeit mit Desktop-User-Agent angefordert"
+  },
+  "linkViewerWindowTitle": {
+    "message": "Linkvorschaufenster"
+  },
+  "pageNote": {
+    "message": "Seitennotiz"
+  },
+  "autoSave": {
+    "message": "Automatisch speichern"
+  },
+  "notePlaceholder": {
+    "message": "Entscheidungen, Aufgaben oder Ideen notieren"
+  },
+  "captureSelection": {
+    "message": "Auswahl erfassen"
+  },
+  "saveAsItem": {
+    "message": "Als Eintrag speichern"
+  },
+  "captures": {
+    "message": "Sammelbox"
+  },
+  "searchCaptures": {
+    "message": "Sammelbox durchsuchen"
+  },
+  "searchPlaceholder": {
+    "message": "Titel, Link oder Inhalt suchen"
+  },
+  "open": {
+    "message": "Offnen"
+  },
+  "delete": {
+    "message": "Loschen"
+  },
+  "editBookmark": {
+    "message": "Lesezeichen bearbeiten"
+  },
+  "deleteBookmark": {
+    "message": "Lesezeichen loschen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "bookmarkName": {
+    "message": "Lesezeichenname"
+  },
+  "bookmarkUrl": {
+    "message": "Link"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "Leer lassen fur automatisches Abrufen"
+  },
+  "confirmAdd": {
+    "message": "Hinzufugen bestatigen"
+  },
+  "loadingDiagnosis": {
+    "message": "Diagnose wird geladen"
+  },
+  "close": {
+    "message": "Schliessen"
+  },
+  "waitingDiagnosis": {
+    "message": "Warte auf Diagnose"
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "saving": {
+    "message": "Speichern"
+  },
+  "savedNewItem": {
+    "message": "Neuer Eintrag gespeichert"
+  },
+  "capturing": {
+    "message": "Erfassen"
+  },
+  "selectedTextSaved": {
+    "message": "Ausgewahlter Text gespeichert"
+  },
+  "noCopyableLink": {
+    "message": "Kein Link zum Kopieren"
+  },
+  "linkCopied": {
+    "message": "Link kopiert"
+  },
+  "copyFailed": {
+    "message": "Kopieren fehlgeschlagen"
+  },
+  "noContent": {
+    "message": "Kein Inhalt"
+  },
+  "savedAsItem": {
+    "message": "Als Eintrag gespeichert"
+  },
+  "saveChanges": {
+    "message": "Anderungen speichern"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "Sie konnen nur einen Link eingeben. Titel und Symbol werden automatisch abgerufen."
+  },
+  "editBookmarkHint": {
+    "message": "Ein vorhandenes Lesezeichen wird bearbeitet. Beim Speichern bleibt seine Position in der Lesezeichenleiste erhalten."
+  },
+  "savingBookmarkEdit": {
+    "message": "Lesezeichenanderungen werden gespeichert."
+  },
+  "addingBookmark": {
+    "message": "Lesezeichen wird hinzugefugt."
+  },
+  "fetchingBookmarkMeta": {
+    "message": "Seitentitel und Symbol werden abgerufen."
+  },
+  "bookmarkUpdated": {
+    "message": "Lesezeichen aktualisiert"
+  },
+  "bookmarkAdded": {
+    "message": "Lesezeichen hinzugefugt"
+  },
+  "autoFetchFailed": {
+    "message": "Automatisches Abrufen fehlgeschlagen: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "Lesezeichen wird geoffnet"
+  },
+  "bookmarkOpened": {
+    "message": "Lesezeichen geoffnet"
+  },
+  "noOpenPage": {
+    "message": "Keine Seite geoffnet"
+  },
+  "diagnosingCurrentPage": {
+    "message": "Aktuelle Seite wird diagnostiziert..."
+  },
+  "diagnosisComplete": {
+    "message": "Diagnose abgeschlossen"
+  },
+  "diagnosisFailed": {
+    "message": "Diagnose fehlgeschlagen"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "Diagnose fehlgeschlagen: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "Zu Mobil gewechselt"
+  },
+  "switchedDesktop": {
+    "message": "Zu Desktop gewechselt"
+  },
+  "ready": {
+    "message": "Bereit"
+  },
+  "webpage": {
+    "message": "Webseite"
+  },
+  "yes": {
+    "message": "Ja"
+  },
+  "no": {
+    "message": "Nein"
+  },
+  "hit": {
+    "message": "Treffer"
+  },
+  "miss": {
+    "message": "Kein Treffer"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "Angeforderte URL"
+  },
+  "diagnosisFinalUrl": {
+    "message": "Endgultige URL"
+  },
+  "diagnosisRawIframe": {
+    "message": "Raw-iframe-Zulassungsliste"
+  },
+  "diagnosisStatus": {
+    "message": "Status"
+  },
+  "diagnosisSuccess": {
+    "message": "Erfolg"
+  },
+  "diagnosisRedirected": {
+    "message": "Weitergeleitet"
+  },
+  "diagnosisElapsed": {
+    "message": "Dauer"
+  },
+  "diagnosisTitle": {
+    "message": "Titel"
+  },
+  "diagnosisError": {
+    "message": "Fehler"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "Wichtige Antwort-Header (Rohantwort des Diagnose-fetch; nicht zwingend die fur den iframe geanderte Antwort):"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- Keine wichtigen Antwort-Header gelesen"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "Einbettungsrisiken:"
+  },
+  "diagnosisDnr": {
+    "message": "DNR-Trefferdiagnose:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "Beobachtete Dokumentanfragen:"
+  },
+  "diagnosisSuggestion": {
+    "message": "Vorschlag:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- Kein automatischer Vorschlag"
+  },
+  "diagnosisSessionRules": {
+    "message": "Aktuelle Sitzungsregeln:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- Keine SidePilot-Sitzungsregeln gefunden"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- Diese Adresse ist auf der Raw-iframe-Zulassungsliste. SidePilot uberspringt die Anderung von Antwort-Headern fur Einbettungsbeschrankungen; der gewahlte mobile/Desktop-UA bleibt aktiv."
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- Diese Diagnose hat nur den Diagnose-fetch/xmlhttprequest beobachtet und keine main_frame/sub_frame-Dokumentanfragen des iframes. Offnen oder laden Sie die Seite neu und diagnostizieren Sie erneut."
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- Diese Website ladt den Anmeldestatus moglicherweise uber einen Service Worker. Fugen Sie diese Website als Lesezeichen hinzu oder bearbeiten Sie sie, setzen Sie den Offnungsmodus auf Ohne SW neu laden und offnen Sie sie erneut."
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- Dokumentanfragen und Einbettungskompatibilitatsregeln wurden getroffen. Wenn die Seite weiterhin leer bleibt, prufen Sie zuerst Website-Skripte, angemeldete APIs oder nachgeladene Ressourcen."
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- Regeltreffer konnen nicht gelesen werden$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- Kurzlich getroffene SidePilot-Regeln: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- Keine aktuellen SidePilot-Regeltreffer erkannt"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- Einbettungskompatibilitatsregel: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- Mobile-UA-Regel: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- Gepruft seit: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- Kurzlich getroffene Anfragen:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- Keine onRuleMatchedDebug-Ereignisse empfangen. Die Seite wurde moglicherweise noch nicht neu geladen oder der aktuelle Browser stellt keine Debug-Ereignisse bereit."
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- Lesen fehlgeschlagen: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- Keine gleichursprunglichen Dokumentanfragen beobachtet"
+  },
+  "dropCheckLink": {
+    "message": "Loslassen, um zu prufen, ob der Link gultig ist."
+  },
+  "dropReplaceCurrent": {
+    "message": "Sie konnen einen neuen Link ablegen, um die aktuelle Seite zu ersetzen."
+  },
+  "invalidLink": {
+    "message": "Ungultiger Link"
+  },
+  "releaseToOpenLink": {
+    "message": "Loslassen, um Link zu offnen"
+  },
+  "openingNewLink": {
+    "message": "Neuer Link wird geoffnet"
+  },
+  "newLinkOpened": {
+    "message": "Neuer Link geoffnet"
+  },
+  "openFailed": {
+    "message": "Offnen fehlgeschlagen"
+  },
+  "dropInPreviewOnly": {
+    "message": "Legen Sie den Link im Linkvorschau-Bereich ab."
+  },
+  "preparingOpen": {
+    "message": "Offnen wird vorbereitet"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "Ubliche Einbettungsbeschrankungen werden behandelt und die Seite wird geladen."
+  },
+  "opening": {
+    "message": "Offnen"
+  },
+  "stillLoading": {
+    "message": "Ladt noch"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "Wenn die Seite lange leer bleibt, blockiert die Zielsite moglicherweise weiterhin Einbettung durch Dritte. Sie konnen sie in einem neuen Tab offnen."
+  },
+  "rawIframeOpening": {
+    "message": "Diese Website ist auf der Raw-iframe-Zulassungsliste und wird ohne Anderung der Einbettungsbeschrankungs-Header geoffnet."
+  },
+  "legalOpening": {
+    "message": "Der Link ist gultig und wird in der Seitenleiste geoffnet. Einige Websites konnen die Einbettung weiterhin per Skript blockieren."
+  },
+  "staleWorkerFallback": {
+    "message": "Der Erweiterungshintergrund ist noch eine alte Version. Laden Sie die Erweiterung unter chrome://extensions/ neu. Vorerst wird direktes Offnen versucht."
+  },
+  "restored": {
+    "message": "Wiederhergestellt"
+  },
+  "restoreHint": {
+    "message": "Zuletzt geoffneten Link wiederhergestellt. Einige Websites konnen die Einbettung weiterhin per Skript blockieren."
+  },
+  "restoreFailed": {
+    "message": "Wiederherstellung fehlgeschlagen"
+  },
+  "closedPage": {
+    "message": "Aktuelle Seite geschlossen"
+  },
+  "refreshed": {
+    "message": "Neu geladen"
+  },
+  "refreshFailed": {
+    "message": "Neu laden fehlgeschlagen"
+  },
+  "noPage": {
+    "message": "Keine Seite"
+  },
+  "reloading": {
+    "message": "Wird neu geladen"
+  },
+  "opened": {
+    "message": "Geoffnet"
+  },
+  "loadComplete": {
+    "message": "Laden abgeschlossen"
+  },
+  "loadCompleteHint": {
+    "message": "Der Browserbereich hat das Signal fur abgeschlossenes Laden erhalten. Wenn der Inhalt weiterhin leer ist, blockieren meist Website-Skripte, Anmeldestatus oder eine weitergeleitete Domain weiterhin die Einbettung."
+  },
+  "validationNoLink": {
+    "message": "Kein Link gelesen. Legen Sie einen Webseitenlink ab."
+  },
+  "validationLinkTooLong": {
+    "message": "Der Link ist zu lang, um sicher geoffnet zu werden."
+  },
+  "validationBadFormat": {
+    "message": "Das Linkformat ist falsch. Prufen Sie, ob es eine vollstandige URL ist."
+  },
+  "validationHttpOnly": {
+    "message": "Nur http- oder https-Links werden unterstutzt."
+  },
+  "validationNoHostname": {
+    "message": "Dem Link fehlt ein gultiger Hostname."
+  },
+  "validationNoCredentials": {
+    "message": "Links mit Benutzernamen oder Passwortern werden nicht unterstutzt."
+  },
+  "ariaOpenBookmark": {
+    "message": "Lesezeichen offnen: $title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "Keine passenden Eintrage"
+  },
+  "emptyNoCaptures": {
+    "message": "Noch keine Erfassungen"
+  },
+  "noteKind": {
+    "message": "Notiz"
+  },
+  "noSource": {
+    "message": "Keine Quelle"
+  },
+  "operationFailed": {
+    "message": "Vorgang fehlgeschlagen"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "Erlaube Browserdaten, um No SW reload zu verwenden."
+  },
+  "contextMenuCaptureSelection": {
+    "message": "Auswahl in SidePilot speichern"
+  },
+  "selectionCaptureBlocked": {
+    "message": "Die aktuelle Seite erlaubt keine Auswahl-Erfassung durch die Erweiterung."
+  },
+  "noSelectedText": {
+    "message": "Auf der aktuellen Seite wurde kein Text ausgewahlt."
+  },
+  "untitledPage": {
+    "message": "Unbenannte Seite"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "Im Hauptfenster offnen"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "Ohne SW neu laden"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "In Seitenfenster offnen"
+  },
+  "openedInSideWindow": {
+    "message": "In Seitenfenster geoffnet."
+  },
+  "requestTimeout": {
+    "message": "Zeituberschreitung bei der Anfrage"
+  },
+  "bookmarkOpenMode": {
+    "message": "Öffnungsmodus"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "In der Seitenleiste öffnen"
+  },
+  "bookmarkUaMode": {
+    "message": "UA-Modus"
+  },
+  "bookmarkDragFilled": {
+    "message": "Link erfolgreich erkannt und ausgefüllt."
+  }
+}

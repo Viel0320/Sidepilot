@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SidePilot</title>
+    <link rel="stylesheet" href="sidepanel.css">
+  </head>
+  <body>
+    <aside class="bookmark-rail" aria-label="Bookmarks" data-i18n-aria-label="bookmarkRailLabel">
+      <!-- Dock Home Control (Keep the browsing-mode return path fixed at the start of the bottom dock instead of consuming iframe viewport height.) This control keeps the existing close-current-page wording while its home icon communicates return-to-workspace behavior. -->
+      <button class="bookmark-rail-home" id="railHomeButton" type="button" title="Close current page" aria-label="Close current page" data-i18n-title="closeCurrentPage" data-i18n-aria-label="closeCurrentPage">
+        <span class="material-icon material-icon-home" aria-hidden="true"></span>
+      </button>
+      <div class="bookmark-rail-list" id="bookmarkRailList" aria-live="polite"></div>
+      <!-- All Bookmarks Dock Menu Button (Keep the complete manually ordered Bookmark list one tap away while the visible dock strip stays optimized for recent usage.) -->
+      <button class="bookmark-rail-all" id="allBookmarksMenuButton" type="button" title="All bookmarks" aria-label="All bookmarks" data-i18n-title="allBookmarks" data-i18n-aria-label="allBookmarks" aria-haspopup="menu" aria-expanded="false">
+        <span class="material-icon material-icon-more-vert" aria-hidden="true"></span>
+      </button>
+      <button class="bookmark-rail-add" id="bookmarkRailAddButton" type="button" title="Add bookmark" aria-label="Add bookmark" data-i18n-title="addBookmark" data-i18n-aria-label="addBookmark">
+        <span class="material-icon material-icon-add" aria-hidden="true"></span>
+      </button>
+      <button class="bookmark-rail-settings" id="bookmarkRailSettingsButton" type="button" title="Settings" aria-label="Settings" data-i18n-title="settings" data-i18n-aria-label="settings" aria-haspopup="menu" aria-expanded="false">
+        <span class="material-icon material-icon-settings" aria-hidden="true"></span>
+      </button>
+    </aside>
+
+    <!-- Dock Settings Menu (Keep page actions and language selection anchored above the bottom dock gear so commands remain reachable without a separate top bar.) -->
+    <div class="settings-menu" id="settingsMenu" role="menu" aria-labelledby="bookmarkRailSettingsButton" hidden>
+      <div class="settings-menu-panel" id="settingsRootMenu">
+        <!-- Settings Viewer Actions (Move lower-frequency page commands back into settings so the bottom Bookmark dock can devote width to navigation.) -->
+        <button class="settings-menu-item" id="reloadMenuItem" type="button" role="menuitem" data-i18n="reload">Reload</button>
+        <button class="settings-menu-item" id="openMainWindowMenuItem" type="button" role="menuitem" data-i18n="openMainWindow">Open in main window</button>
+        <button class="settings-menu-item" id="copyLinkMenuItem" type="button" role="menuitem" data-i18n="copyLink">Copy link</button>
+        <button class="settings-menu-item" id="toggleUaMenuItem" type="button" role="menuitem" data-i18n="toggleUaDesktop">Switch to desktop</button>
+        <button class="settings-menu-item" id="diagnoseMenuItem" type="button" role="menuitem" data-i18n="diagnose">Diagnose</button>
+        <!-- Configure Shortcuts Option (Add a settings menu button to let user open the Chrome extension shortcuts configuration page) -->
+        <button class="settings-menu-item" id="configureShortcutsMenuItem" type="button" role="menuitem" data-i18n="configureShortcuts">Keyboard shortcuts</button>
+        <!-- Update Language Menu Title Safely (Remove test identifier from i18n key and content to match user settings renaming) -->
+        <button class="settings-menu-item settings-submenu-trigger" id="languageMenuItem" type="button" role="menuitem" aria-haspopup="menu" aria-expanded="false" data-i18n="languageMenuTitle">Language</button>
+      </div>
+      <div class="locale-menu" id="localeMenu" role="menu" aria-labelledby="languageMenuItem" hidden>
+        <button class="settings-menu-item settings-back-item" id="languageMenuBackButton" type="button" role="menuitem" data-i18n="settings">Settings</button>
+        <!-- Language Submenu Title (Label the locale choices with the same non-test i18n key used by the rail settings entry.) -->
+        <div class="locale-menu-title" data-i18n="languageMenuTitle">Language</div>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="" data-i18n="languageAuto">Auto</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="zh_CN" data-i18n="languageZhCn">Simplified Chinese</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="zh_HK" data-i18n="languageZhHk">Traditional Chinese (Hong Kong)</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="zh_TW" data-i18n="languageZhTw">Traditional Chinese (Taiwan)</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="en" data-i18n="languageEn">English</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="ja" data-i18n="languageJa">Japanese</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="fr" data-i18n="languageFr">French</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="de" data-i18n="languageDe">German</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="ru" data-i18n="languageRu">Russian</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="es" data-i18n="languageEs">Spanish</button>
+        <button class="locale-menu-item" type="button" role="menuitemradio" data-locale="pt_PT" data-i18n="languagePt">Portuguese</button>
+      </div>
+    </div>
+
+    <!-- All Bookmarks Menu (Render the complete manually ordered Bookmark set outside the scrolling recent dock so overflow never hides management access.) -->
+    <div class="all-bookmarks-menu" id="allBookmarksMenu" role="menu" aria-labelledby="allBookmarksMenuButton" hidden>
+      <div class="all-bookmarks-menu-list" id="allBookmarksMenuList"></div>
+    </div>
+
+    <main class="shell">
+      <section class="panel-section link-viewer" aria-labelledby="linkViewerTitle">
+        <div class="section-heading">
+          <h2 id="linkViewerTitle" data-i18n="linkPreview">Link preview</h2>
+          <span class="status-pill" id="viewerStatus" data-i18n="waitingForLink">Waiting for link</span>
+        </div>
+        <div class="drop-zone" id="linkDropZone" role="button" tabindex="0" aria-describedby="dropMessage">
+          <p data-i18n="dropLink">Drop a link</p>
+          <span data-i18n="supportHttpHttps">Supports http and https pages</span>
+        </div>
+        <p class="drop-message" id="dropMessage" aria-live="polite" data-i18n="dropMessageDefault">Drop a web link here to open it in the side panel.</p>
+        <div class="viewer-frame-wrap" id="viewerFrameWrap" hidden>
+          <div class="viewer-surface">
+            <div class="viewer-toolbar">
+              <p class="viewer-url" id="viewerUrl"></p>
+              <span class="viewer-mode" id="viewerModeLabel" title="Current User-Agent mode" data-i18n="mobile" data-i18n-title="viewerModeTitleDefault">Mobile</span>
+            </div>
+            <!-- Viewer Clipboard Delegation (Allow embedded web pages to use user-activated clipboard writes inside the Side Panel iframe without granting clipboard read access.) -->
+            <iframe
+              class="link-frame"
+              id="linkFrame"
+              title="Link preview window"
+              data-i18n-title="linkViewerWindowTitle"
+              allow="clipboard-write *"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+            <!-- Viewer menu dismissal layer: Capture the first click over the embedded page while a SidePilot menu is open, because cross-origin iframe clicks cannot bubble back into the side-panel document. -->
+            <div class="viewer-menu-dismiss-layer" id="viewerMenuDismissLayer" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel-section" aria-labelledby="noteTitle">
+        <div class="section-heading">
+          <h2 id="noteTitle" data-i18n="pageNote">Page note</h2>
+          <span class="status-pill subtle" id="noteStatus" data-i18n="autoSave">Auto save</span>
+        </div>
+        <textarea id="pageNote" class="note-input" rows="7" placeholder="Record notes, todos, or ideas" data-i18n-placeholder="notePlaceholder"></textarea>
+        <div class="note-action-row">
+          <button class="secondary-button" id="captureButton" type="button" data-i18n="captureSelection">Capture selection</button>
+          <button class="secondary-button" id="saveNoteAsCaptureButton" type="button" data-i18n="saveAsItem">Save as item</button>
+        </div>
+      </section>
+
+      <section class="panel-section" aria-labelledby="capturesTitle">
+        <div class="section-heading">
+          <h2 id="capturesTitle" data-i18n="captures">Captures</h2>
+          <span class="status-pill subtle" id="captureCount">0</span>
+        </div>
+        <label class="search-box">
+          <span class="visually-hidden" data-i18n="searchCaptures">Search captures</span>
+          <input id="searchInput" type="search" placeholder="Search title, link, or content" data-i18n-placeholder="searchPlaceholder">
+        </label>
+        <div class="capture-list" id="captureList" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <template id="captureTemplate">
+      <article class="capture-item">
+        <div class="capture-topline">
+          <span class="capture-kind"></span>
+          <time class="capture-time"></time>
+        </div>
+        <p class="capture-text"></p>
+        <a class="capture-source" target="_blank" rel="noreferrer"></a>
+        <div class="capture-actions">
+          <button class="text-button open-capture" type="button" data-i18n="open">Open</button>
+          <button class="text-button danger delete-capture" type="button" data-i18n="delete">Delete</button>
+        </div>
+      </article>
+    </template>
+
+    <div class="bookmark-menu" id="bookmarkMenu" hidden>
+      <button class="text-button" id="editBookmarkMenuItem" type="button" data-i18n="editBookmark">Edit bookmark</button>
+      <button class="text-button danger" id="deleteBookmarkMenuItem" type="button" data-i18n="deleteBookmark">Delete bookmark</button>
+    </div>
+
+    <dialog class="bookmark-dialog" id="bookmarkDialog">
+      <form class="bookmark-form" id="bookmarkForm">
+        <div class="section-heading">
+          <h2 id="bookmarkDialogTitle" data-i18n="addBookmark">Add bookmark</h2>
+          <button class="text-button" id="cancelBookmarkButton" type="button" data-i18n="cancel">Cancel</button>
+        </div>
+        <label class="field-label">
+          <span data-i18n="bookmarkName">Bookmark name</span>
+          <input id="bookmarkNameInput" type="text" autocomplete="off" placeholder="Leave blank to fetch automatically" data-i18n-placeholder="bookmarkNamePlaceholder">
+        </label>
+        <label class="field-label">
+          <span data-i18n="bookmarkUrl">Link</span>
+          <input id="bookmarkUrlInput" type="text" autocomplete="off" placeholder="https://example.com" required>
+        </label>
+        <fieldset class="dialog-mode-options">
+          <legend data-i18n="bookmarkOpenMode">Open mode</legend>
+          <label class="dialog-mode-option">
+            <input type="radio" name="bookmarkOpenMode" value="sidePanel" checked>
+            <span data-i18n="bookmarkOpenModeSidePanel">Open in side panel</span>
+          </label>
+          <label class="dialog-mode-option">
+            <input type="radio" name="bookmarkOpenMode" value="noSwReload">
+            <span data-i18n="siteBlacklistModeNoSwReload">No SW reload</span>
+          </label>
+          <label class="dialog-mode-option">
+            <input type="radio" name="bookmarkOpenMode" value="openInMainWindow">
+            <span data-i18n="siteBlacklistModeOpenInMainWindow">Open in main window</span>
+          </label>
+          <label class="dialog-mode-option">
+            <input type="radio" name="bookmarkOpenMode" value="openInSideWindow">
+            <!-- Label Content Update (Change side window label to independent window to match behavior) - Change text to Open in independent window to match standalone popup window behavior -->
+            <span data-i18n="siteBlacklistModeOpenInSideWindow">Open in independent window</span>
+          </label>
+        </fieldset>
+        <fieldset class="dialog-mode-options">
+          <legend data-i18n="bookmarkUaMode">UA mode</legend>
+          <label class="dialog-mode-option">
+            <input type="radio" name="bookmarkUaMode" value="mobile" checked>
+            <span data-i18n="mobile">Mobile</span>
+          </label>
+          <label class="dialog-mode-option">
+            <input type="radio" name="bookmarkUaMode" value="desktop">
+            <span data-i18n="desktop">Desktop</span>
+          </label>
+        </fieldset>
+        <p class="form-message" id="bookmarkFormMessage" aria-live="polite"></p>
+        <button class="secondary-button dialog-confirm-button" id="confirmBookmarkButton" type="submit" data-i18n="confirmAdd">Confirm add</button>
+      </form>
+    </dialog>
+
+    <dialog class="diagnosis-dialog" id="diagnosisDialog">
+      <div class="diagnosis-panel">
+        <div class="section-heading">
+          <h2 data-i18n="loadingDiagnosis">Loading diagnosis</h2>
+          <button class="text-button" id="closeDiagnosisButton" type="button" data-i18n="close">Close</button>
+        </div>
+        <pre class="diagnosis-output" id="diagnosisOutput" data-i18n="waitingDiagnosis">Waiting for diagnosis</pre>
+      </div>
+    </dialog>
+
+    <!-- Development Side Panel TypeScript Entry (Load the typed source Side Panel entry for CRXJS/Vite serve mode while production keeps using sidepanel.js.) -->
+    <script type="module" src="/src/entry/sidepanel.ts"></script>
+  </body>
+</html>
+

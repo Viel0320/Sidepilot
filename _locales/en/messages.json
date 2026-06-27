@@ -1,0 +1,589 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "A focused Chrome side panel workspace for page notes and quick captures."
+  },
+  "actionDefaultTitle": {
+    "message": "Open SidePilot"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "Toggle the SidePilot side panel"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "Save the selected text from the current page"
+  },
+  "bookmarkRailLabel": {
+    "message": "Bookmark switcher"
+  },
+  "addBookmark": {
+    "message": "Add bookmark"
+  },
+  "allBookmarks": {
+    "message": "All bookmarks"
+  },
+  "toolsMenu": {
+    "message": "Tools menu"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "languageMenuTitle": {
+    "message": "Language"
+  },
+  "languageAuto": {
+    "message": "Auto"
+  },
+  "languageZhCn": {
+    "message": "Simplified Chinese"
+  },
+  "languageZhHk": {
+    "message": "Traditional Chinese (Hong Kong)"
+  },
+  "languageZhTw": {
+    "message": "Traditional Chinese (Taiwan)"
+  },
+  "languageEn": {
+    "message": "English"
+  },
+  "languageJa": {
+    "message": "Japanese"
+  },
+  "languageFr": {
+    "message": "French"
+  },
+  "languageDe": {
+    "message": "German"
+  },
+  "languageRu": {
+    "message": "Russian"
+  },
+  "languageEs": {
+    "message": "Spanish"
+  },
+  "languagePt": {
+    "message": "Portuguese"
+  },
+  "closeCurrentPage": {
+    "message": "Close current page"
+  },
+  "reload": {
+    "message": "Reload"
+  },
+  "copyLink": {
+    "message": "Copy link"
+  },
+  "openMainWindow": {
+    "message": "Open in main window"
+  },
+  "toggleUaDesktop": {
+    "message": "Switch to desktop"
+  },
+  "toggleUaMobile": {
+    "message": "Switch to mobile"
+  },
+  "diagnose": {
+    "message": "Diagnose"
+  },
+  "configureShortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "linkPreview": {
+    "message": "Link preview"
+  },
+  "waitingForLink": {
+    "message": "Waiting for link"
+  },
+  "dropLink": {
+    "message": "Drop a link"
+  },
+  "supportHttpHttps": {
+    "message": "Supports http and https pages"
+  },
+  "dropMessageDefault": {
+    "message": "Drop a web link here. If it is valid, it will open in the side panel."
+  },
+  "mobile": {
+    "message": "Mobile"
+  },
+  "desktop": {
+    "message": "Desktop"
+  },
+  "viewerModeTitleDefault": {
+    "message": "Current User-Agent mode"
+  },
+  "mobileUaTitle": {
+    "message": "Currently requesting pages with a mobile User-Agent"
+  },
+  "desktopUaTitle": {
+    "message": "Currently requesting pages with a desktop User-Agent"
+  },
+  "linkViewerWindowTitle": {
+    "message": "Link preview window"
+  },
+  "pageNote": {
+    "message": "Page note"
+  },
+  "autoSave": {
+    "message": "Auto save"
+  },
+  "notePlaceholder": {
+    "message": "Record decisions, todos, or ideas"
+  },
+  "captureSelection": {
+    "message": "Capture selection"
+  },
+  "saveAsItem": {
+    "message": "Save as item"
+  },
+  "captures": {
+    "message": "Inbox"
+  },
+  "searchCaptures": {
+    "message": "Search inbox"
+  },
+  "searchPlaceholder": {
+    "message": "Search title, link, or content"
+  },
+  "open": {
+    "message": "Open"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "editBookmark": {
+    "message": "Edit bookmark"
+  },
+  "deleteBookmark": {
+    "message": "Delete bookmark"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "bookmarkName": {
+    "message": "Bookmark name"
+  },
+  "bookmarkUrl": {
+    "message": "Link"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "Leave blank to fetch automatically"
+  },
+  "confirmAdd": {
+    "message": "Confirm add"
+  },
+  "loadingDiagnosis": {
+    "message": "Loading diagnosis"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "waitingDiagnosis": {
+    "message": "Waiting for diagnosis"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "saving": {
+    "message": "Saving"
+  },
+  "savedNewItem": {
+    "message": "Saved new item"
+  },
+  "capturing": {
+    "message": "Capturing"
+  },
+  "selectedTextSaved": {
+    "message": "Selected text saved"
+  },
+  "noCopyableLink": {
+    "message": "No link to copy"
+  },
+  "linkCopied": {
+    "message": "Link copied"
+  },
+  "copyFailed": {
+    "message": "Copy failed"
+  },
+  "noContent": {
+    "message": "No content"
+  },
+  "savedAsItem": {
+    "message": "Saved as item"
+  },
+  "saveChanges": {
+    "message": "Save changes"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "You can enter only a link. The title and icon will be fetched automatically."
+  },
+  "editBookmarkHint": {
+    "message": "Editing an existing bookmark. Saving will keep its position in the bookmark rail."
+  },
+  "savingBookmarkEdit": {
+    "message": "Saving bookmark changes."
+  },
+  "addingBookmark": {
+    "message": "Adding bookmark."
+  },
+  "fetchingBookmarkMeta": {
+    "message": "Fetching page title and icon."
+  },
+  "bookmarkUpdated": {
+    "message": "Bookmark updated"
+  },
+  "bookmarkAdded": {
+    "message": "Bookmark added"
+  },
+  "autoFetchFailed": {
+    "message": "Auto fetch failed: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "Opening bookmark"
+  },
+  "bookmarkOpened": {
+    "message": "Bookmark opened"
+  },
+  "noOpenPage": {
+    "message": "No page is open"
+  },
+  "diagnosingCurrentPage": {
+    "message": "Diagnosing current page..."
+  },
+  "diagnosisComplete": {
+    "message": "Diagnosis complete"
+  },
+  "diagnosisFailed": {
+    "message": "Diagnosis failed"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "Diagnosis failed: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "Switched to mobile"
+  },
+  "switchedDesktop": {
+    "message": "Switched to desktop"
+  },
+  "ready": {
+    "message": "Ready"
+  },
+  "webpage": {
+    "message": "Webpage"
+  },
+  "yes": {
+    "message": "Yes"
+  },
+  "no": {
+    "message": "No"
+  },
+  "hit": {
+    "message": "Hit"
+  },
+  "miss": {
+    "message": "Miss"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "Requested URL"
+  },
+  "diagnosisFinalUrl": {
+    "message": "Final URL"
+  },
+  "diagnosisRawIframe": {
+    "message": "Raw iframe allowlist"
+  },
+  "diagnosisStatus": {
+    "message": "Status"
+  },
+  "diagnosisSuccess": {
+    "message": "Success"
+  },
+  "diagnosisRedirected": {
+    "message": "Redirected"
+  },
+  "diagnosisElapsed": {
+    "message": "Elapsed"
+  },
+  "diagnosisTitle": {
+    "message": "Title"
+  },
+  "diagnosisError": {
+    "message": "Error"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "Key response headers (raw response from diagnostic fetch; not necessarily the response modified for the iframe):"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- No key response headers found"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "Embedding risks:"
+  },
+  "diagnosisDnr": {
+    "message": "DNR match diagnosis:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "Document request observations:"
+  },
+  "diagnosisSuggestion": {
+    "message": "Suggestion:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- No automatic suggestion"
+  },
+  "diagnosisSessionRules": {
+    "message": "Current session rules:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- No SidePilot session rules found"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- This URL is on the raw iframe allowlist. SidePilot will skip modifying embedding restriction response headers; the selected mobile/desktop UA still applies."
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- This diagnosis only observed the diagnostic fetch/xmlhttprequest and did not observe iframe main_frame/sub_frame document requests. Reopen or reload the page, then diagnose again."
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- This site may load logged-in state through a Service Worker. Add or edit this site as a bookmark, set Open mode to No SW reload, then reopen it."
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- Document requests and embedding compatibility rules matched. If the page is still blank, check site scripts, logged-in APIs, or later resource loading first."
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- Unable to read rule matches$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- Recently matched SidePilot rules: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- No recent SidePilot rule matches detected"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- Embedding compatibility rule: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- Mobile UA rule: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- Inspecting since: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- Recent matched requests:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- No onRuleMatchedDebug events received. The page may not have reloaded yet, or the current browser may not expose debug events."
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- Read failed: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- No same-origin document requests observed"
+  },
+  "dropCheckLink": {
+    "message": "Release to check whether the link is valid."
+  },
+  "dropReplaceCurrent": {
+    "message": "You can drop a new link to replace the current page."
+  },
+  "invalidLink": {
+    "message": "Invalid link"
+  },
+  "releaseToOpenLink": {
+    "message": "Release to open link"
+  },
+  "openingNewLink": {
+    "message": "Opening new link"
+  },
+  "newLinkOpened": {
+    "message": "New link opened"
+  },
+  "openFailed": {
+    "message": "Open failed"
+  },
+  "dropInPreviewOnly": {
+    "message": "Drop the link in the link preview area."
+  },
+  "preparingOpen": {
+    "message": "Preparing to open"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "Handling common embedding restrictions and loading the page."
+  },
+  "opening": {
+    "message": "Opening"
+  },
+  "stillLoading": {
+    "message": "Still loading"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "If the page stays blank for a long time, the target site may still block third-party embedding. You can open it in a new tab."
+  },
+  "rawIframeOpening": {
+    "message": "This site is on the raw iframe allowlist and is opening without modifying embedding restriction response headers."
+  },
+  "legalOpening": {
+    "message": "The link is valid and is opening in the side panel. A few sites may still block embedding with scripts."
+  },
+  "staleWorkerFallback": {
+    "message": "The extension background is still an old version. Reload the extension at chrome://extensions/. Trying to open directly for now."
+  },
+  "restored": {
+    "message": "Restored"
+  },
+  "restoreHint": {
+    "message": "Restored the last opened link. A few sites may still block embedding with scripts."
+  },
+  "restoreFailed": {
+    "message": "Restore failed"
+  },
+  "closedPage": {
+    "message": "Closed current page"
+  },
+  "refreshed": {
+    "message": "Refreshed"
+  },
+  "refreshFailed": {
+    "message": "Refresh failed"
+  },
+  "noPage": {
+    "message": "No page"
+  },
+  "reloading": {
+    "message": "Reloading"
+  },
+  "opened": {
+    "message": "Opened"
+  },
+  "loadComplete": {
+    "message": "Load complete"
+  },
+  "loadCompleteHint": {
+    "message": "The browsing area received the load-complete signal. If content is still blank, site scripts, logged-in state, or a redirected domain usually continue blocking embedding."
+  },
+  "validationNoLink": {
+    "message": "No link was read. Drop a webpage link."
+  },
+  "validationLinkTooLong": {
+    "message": "The link is too long to open safely."
+  },
+  "validationBadFormat": {
+    "message": "The link format is incorrect. Check that it is a complete URL."
+  },
+  "validationHttpOnly": {
+    "message": "Only http or https links are supported."
+  },
+  "validationNoHostname": {
+    "message": "The link is missing a valid hostname."
+  },
+  "validationNoCredentials": {
+    "message": "Links containing usernames or passwords are not supported."
+  },
+  "ariaOpenBookmark": {
+    "message": "Open bookmark: $title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "No matching items"
+  },
+  "emptyNoCaptures": {
+    "message": "No captures yet"
+  },
+  "noteKind": {
+    "message": "Note"
+  },
+  "noSource": {
+    "message": "No source"
+  },
+  "operationFailed": {
+    "message": "Operation failed"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "Grant browsing data permission to use No SW reload."
+  },
+  "contextMenuCaptureSelection": {
+    "message": "Save selection to SidePilot"
+  },
+  "selectionCaptureBlocked": {
+    "message": "The current page does not allow extension selection capture."
+  },
+  "noSelectedText": {
+    "message": "No selected text found on the current page."
+  },
+  "untitledPage": {
+    "message": "Untitled page"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "Open in main window"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "No SW reload"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "Open in independent window",
+    "description": "Label Content Update (Change side window label to independent window to match behavior) - Updated message from 'Open in side window' to 'Open in independent window' to match popup window behavior."
+  },
+  "openedInSideWindow": {
+    "message": "Opened in an independent window.",
+    "description": "Notification Content Update (Change side window state notification to independent window) - Updated message from 'Opened in a side window.' to 'Opened in an independent window.' to match popup window behavior."
+  },
+  "requestTimeout": {
+    "message": "Request timed out"
+  },
+  "bookmarkOpenMode": {
+    "message": "Open mode"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "Open in side panel"
+  },
+  "bookmarkUaMode": {
+    "message": "UA mode"
+  },
+  "bookmarkDragFilled": {
+    "message": "Link detected and filled successfully."
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "ページメモとクイックキャプチャのための集中型 Chrome サイドパネルワークスペースです。"
+  },
+  "actionDefaultTitle": {
+    "message": "SidePilot を開く"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "SidePilot サイドパネルを切り替える"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "現在のページで選択したテキストを保存"
+  },
+  "bookmarkRailLabel": {
+    "message": "ブックマーク切り替えバー"
+  },
+  "addBookmark": {
+    "message": "ブックマークを追加"
+  },
+  "allBookmarks": {
+    "message": "すべてのブックマーク"
+  },
+  "toolsMenu": {
+    "message": "ツールメニュー"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "languageMenuTitle": {
+    "message": "言語"
+  },
+  "languageAuto": {
+    "message": "自動"
+  },
+  "languageZhCn": {
+    "message": "簡体字中国語"
+  },
+  "languageZhHk": {
+    "message": "繁体字中国語（香港）"
+  },
+  "languageZhTw": {
+    "message": "繁体字中国語（台湾）"
+  },
+  "languageEn": {
+    "message": "英語"
+  },
+  "languageJa": {
+    "message": "日本語"
+  },
+  "languageFr": {
+    "message": "フランス語"
+  },
+  "languageDe": {
+    "message": "ドイツ語"
+  },
+  "languageRu": {
+    "message": "ロシア語"
+  },
+  "languageEs": {
+    "message": "スペイン語"
+  },
+  "languagePt": {
+    "message": "ポルトガル語"
+  },
+  "closeCurrentPage": {
+    "message": "現在のページを閉じる"
+  },
+  "reload": {
+    "message": "再読み込み"
+  },
+  "copyLink": {
+    "message": "リンクをコピー"
+  },
+  "openMainWindow": {
+    "message": "メインウィンドウで開く"
+  },
+  "toggleUaDesktop": {
+    "message": "デスクトップ版に切り替え"
+  },
+  "toggleUaMobile": {
+    "message": "モバイル版に切り替え"
+  },
+  "diagnose": {
+    "message": "診断"
+  },
+  "configureShortcuts": {
+    "message": "キーボード ショートカット"
+  },
+  "linkPreview": {
+    "message": "リンクプレビュー"
+  },
+  "waitingForLink": {
+    "message": "リンク待機中"
+  },
+  "dropLink": {
+    "message": "リンクをドロップ"
+  },
+  "supportHttpHttps": {
+    "message": "http と https ページに対応"
+  },
+  "dropMessageDefault": {
+    "message": "Web ページのリンクをここにドロップしてください。有効であればサイドパネル内で開きます。"
+  },
+  "mobile": {
+    "message": "モバイル"
+  },
+  "desktop": {
+    "message": "デスクトップ"
+  },
+  "viewerModeTitleDefault": {
+    "message": "現在の User-Agent モード"
+  },
+  "mobileUaTitle": {
+    "message": "現在はモバイル User-Agent でページをリクエストしています"
+  },
+  "desktopUaTitle": {
+    "message": "現在はデスクトップ User-Agent でページをリクエストしています"
+  },
+  "linkViewerWindowTitle": {
+    "message": "リンクプレビューウィンドウ"
+  },
+  "pageNote": {
+    "message": "ページメモ"
+  },
+  "autoSave": {
+    "message": "自動保存"
+  },
+  "notePlaceholder": {
+    "message": "判断、ToDo、アイデアを記録"
+  },
+  "captureSelection": {
+    "message": "選択範囲をキャプチャ"
+  },
+  "saveAsItem": {
+    "message": "項目として保存"
+  },
+  "captures": {
+    "message": "収集箱"
+  },
+  "searchCaptures": {
+    "message": "収集箱を検索"
+  },
+  "searchPlaceholder": {
+    "message": "タイトル、リンク、内容を検索"
+  },
+  "open": {
+    "message": "開く"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "editBookmark": {
+    "message": "ブックマークを編集"
+  },
+  "deleteBookmark": {
+    "message": "ブックマークを削除"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "bookmarkName": {
+    "message": "ブックマーク名"
+  },
+  "bookmarkUrl": {
+    "message": "リンク"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "空欄なら自動取得"
+  },
+  "confirmAdd": {
+    "message": "追加を確定"
+  },
+  "loadingDiagnosis": {
+    "message": "診断を読み込み中"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "waitingDiagnosis": {
+    "message": "診断待機中"
+  },
+  "saved": {
+    "message": "保存済み"
+  },
+  "saving": {
+    "message": "保存中"
+  },
+  "savedNewItem": {
+    "message": "新しい項目を保存しました"
+  },
+  "capturing": {
+    "message": "キャプチャ中"
+  },
+  "selectedTextSaved": {
+    "message": "選択したテキストを保存しました"
+  },
+  "noCopyableLink": {
+    "message": "コピーできるリンクがありません"
+  },
+  "linkCopied": {
+    "message": "リンクをコピーしました"
+  },
+  "copyFailed": {
+    "message": "コピーに失敗しました"
+  },
+  "noContent": {
+    "message": "内容がありません"
+  },
+  "savedAsItem": {
+    "message": "項目として保存しました"
+  },
+  "saveChanges": {
+    "message": "変更を保存"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "リンクだけでも入力できます。タイトルとアイコンは自動取得されます。"
+  },
+  "editBookmarkHint": {
+    "message": "既存のブックマークを編集中です。保存してもブックマークバー内の位置は保持されます。"
+  },
+  "savingBookmarkEdit": {
+    "message": "ブックマークの変更を保存中です。"
+  },
+  "addingBookmark": {
+    "message": "ブックマークを追加中です。"
+  },
+  "fetchingBookmarkMeta": {
+    "message": "ページタイトルとアイコンを取得中です。"
+  },
+  "bookmarkUpdated": {
+    "message": "ブックマークを更新しました"
+  },
+  "bookmarkAdded": {
+    "message": "ブックマークを追加しました"
+  },
+  "autoFetchFailed": {
+    "message": "自動取得に失敗しました: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "ブックマークを開いています"
+  },
+  "bookmarkOpened": {
+    "message": "ブックマークを開きました"
+  },
+  "noOpenPage": {
+    "message": "開いているページはありません"
+  },
+  "diagnosingCurrentPage": {
+    "message": "現在のページを診断中..."
+  },
+  "diagnosisComplete": {
+    "message": "診断完了"
+  },
+  "diagnosisFailed": {
+    "message": "診断に失敗しました"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "診断に失敗しました: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "モバイル版に切り替えました"
+  },
+  "switchedDesktop": {
+    "message": "デスクトップ版に切り替えました"
+  },
+  "ready": {
+    "message": "準備完了"
+  },
+  "webpage": {
+    "message": "Web ページ"
+  },
+  "yes": {
+    "message": "はい"
+  },
+  "no": {
+    "message": "いいえ"
+  },
+  "hit": {
+    "message": "ヒット"
+  },
+  "miss": {
+    "message": "未ヒット"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "リクエスト URL"
+  },
+  "diagnosisFinalUrl": {
+    "message": "最終 URL"
+  },
+  "diagnosisRawIframe": {
+    "message": "未加工 iframe 許可リスト"
+  },
+  "diagnosisStatus": {
+    "message": "ステータス"
+  },
+  "diagnosisSuccess": {
+    "message": "成功"
+  },
+  "diagnosisRedirected": {
+    "message": "リダイレクト"
+  },
+  "diagnosisElapsed": {
+    "message": "経過時間"
+  },
+  "diagnosisTitle": {
+    "message": "タイトル"
+  },
+  "diagnosisError": {
+    "message": "エラー"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "重要なレスポンスヘッダー（診断 fetch の生レスポンスであり、iframe 実読み込み時に変更済みのレスポンスとは限りません）:"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- 重要なレスポンスヘッダーは見つかりませんでした"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "埋め込みリスク:"
+  },
+  "diagnosisDnr": {
+    "message": "DNR ヒット診断:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "ドキュメントリクエスト観測:"
+  },
+  "diagnosisSuggestion": {
+    "message": "提案:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- 自動提案はありません"
+  },
+  "diagnosisSessionRules": {
+    "message": "現在のセッションルール:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- SidePilot セッションルールは見つかりませんでした"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- この URL は未加工 iframe 許可リストに含まれています。SidePilot は埋め込み制限レスポンスヘッダーの変更をスキップします。選択したモバイル/デスクトップ UA は引き続き適用されます。"
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- 今回の診断では診断 fetch/xmlhttprequest のみ観測され、iframe の main_frame/sub_frame ドキュメントリクエストは観測されませんでした。ページを開き直すか再読み込みしてから再度診断してください。"
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- このサイトはログイン状態の読み込みを Service Worker が引き受けている可能性があります。このサイトをブックマークに追加または編集し、開く方法を「SW なしで再読み込み」に設定してから開き直してください。"
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- ドキュメントリクエストと埋め込み互換ルールがヒットしました。ページがまだ空白の場合は、まずサイトスクリプト、ログイン状態 API、後続リソースの読み込みを確認してください。"
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- ルールヒットを読み取れません$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- 最近ヒットした SidePilot ルール: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- 最近の SidePilot ルールヒットは検出されませんでした"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- 埋め込み互換ルール: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- モバイル UA ルール: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- 検査開始: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- 最近ヒットしたリクエスト:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- onRuleMatchedDebug イベントを受信していません。ページがまだ再読み込みされていないか、現在のブラウザーがデバッグイベントを公開していない可能性があります。"
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- 読み取りに失敗しました: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- 同一オリジンのドキュメントリクエストは観測されませんでした"
+  },
+  "dropCheckLink": {
+    "message": "離すとリンクが有効か確認します。"
+  },
+  "dropReplaceCurrent": {
+    "message": "新しいリンクをドロップして現在のページを置き換えられます。"
+  },
+  "invalidLink": {
+    "message": "無効なリンク"
+  },
+  "releaseToOpenLink": {
+    "message": "離してリンクを開く"
+  },
+  "openingNewLink": {
+    "message": "新しいリンクを開いています"
+  },
+  "newLinkOpened": {
+    "message": "新しいリンクを開きました"
+  },
+  "openFailed": {
+    "message": "開けませんでした"
+  },
+  "dropInPreviewOnly": {
+    "message": "リンクプレビュー領域にリンクをドロップしてください。"
+  },
+  "preparingOpen": {
+    "message": "開く準備中"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "一般的な埋め込み制限を処理してページを読み込んでいます。"
+  },
+  "opening": {
+    "message": "開いています"
+  },
+  "stillLoading": {
+    "message": "まだ読み込み中"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "ページが長時間空白のままの場合、対象サイトがまだサードパーティ埋め込みをブロックしている可能性があります。新しいタブで開けます。"
+  },
+  "rawIframeOpening": {
+    "message": "このサイトは未加工 iframe 許可リストに含まれており、埋め込み制限レスポンスヘッダーを変更せずに開いています。"
+  },
+  "legalOpening": {
+    "message": "リンクは有効で、サイドパネル内で開いています。一部のサイトはスクリプトで埋め込みをブロックする場合があります。"
+  },
+  "staleWorkerFallback": {
+    "message": "拡張機能のバックグラウンドがまだ古いバージョンです。chrome://extensions/ で拡張機能を再読み込みしてください。現在は直接開くことを試みます。"
+  },
+  "restored": {
+    "message": "復元しました"
+  },
+  "restoreHint": {
+    "message": "前回開いたリンクを復元しました。一部のサイトはスクリプトで埋め込みをブロックする場合があります。"
+  },
+  "restoreFailed": {
+    "message": "復元に失敗しました"
+  },
+  "closedPage": {
+    "message": "現在のページを閉じました"
+  },
+  "refreshed": {
+    "message": "再読み込みしました"
+  },
+  "refreshFailed": {
+    "message": "再読み込みに失敗しました"
+  },
+  "noPage": {
+    "message": "ページがありません"
+  },
+  "reloading": {
+    "message": "再読み込み中"
+  },
+  "opened": {
+    "message": "開きました"
+  },
+  "loadComplete": {
+    "message": "読み込み完了"
+  },
+  "loadCompleteHint": {
+    "message": "ブラウズ領域が読み込み完了シグナルを受け取りました。内容がまだ空白の場合、通常はサイトスクリプト、ログイン状態、またはリダイレクト後のドメインが埋め込みをブロックし続けています。"
+  },
+  "validationNoLink": {
+    "message": "リンクを読み取れませんでした。Web ページのリンクをドロップしてください。"
+  },
+  "validationLinkTooLong": {
+    "message": "リンクが長すぎるため安全に開けません。"
+  },
+  "validationBadFormat": {
+    "message": "リンク形式が正しくありません。完全な URL か確認してください。"
+  },
+  "validationHttpOnly": {
+    "message": "http または https リンクのみ対応しています。"
+  },
+  "validationNoHostname": {
+    "message": "リンクに有効なホスト名がありません。"
+  },
+  "validationNoCredentials": {
+    "message": "ユーザー名またはパスワードを含むリンクには対応していません。"
+  },
+  "ariaOpenBookmark": {
+    "message": "ブックマークを開く: $title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "一致する項目はありません"
+  },
+  "emptyNoCaptures": {
+    "message": "収集内容はまだありません"
+  },
+  "noteKind": {
+    "message": "メモ"
+  },
+  "noSource": {
+    "message": "ソースなし"
+  },
+  "operationFailed": {
+    "message": "操作に失敗しました"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "No SW リロードを使うには閲覧データ権限の許可が必要です。"
+  },
+  "contextMenuCaptureSelection": {
+    "message": "選択範囲を SidePilot に保存"
+  },
+  "selectionCaptureBlocked": {
+    "message": "現在のページでは拡張機能による選択範囲のキャプチャが許可されていません。"
+  },
+  "noSelectedText": {
+    "message": "現在のページに選択されたテキストがありません。"
+  },
+  "untitledPage": {
+    "message": "無題のページ"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "メインウィンドウで開く"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "No SW reload"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "独立したウィンドウで開く",
+    "description": "Label Content Update (Change side window label to independent window to match behavior) - Updated message from 'サイドウィンドウで開く' to '独立したウィンドウで開く' to match popup window behavior."
+  },
+  "openedInSideWindow": {
+    "message": "独立したウィンドウで開きました。",
+    "description": "Notification Content Update (Change side window state notification to independent window) - Updated message from 'サイドウィンドウで開きました。' to '独立したウィンドウで開きました。' to match popup window behavior."
+  },
+  "requestTimeout": {
+    "message": "リクエストがタイムアウトしました"
+  },
+  "bookmarkOpenMode": {
+    "message": "開き方"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "サイドパネルで開く"
+  },
+  "bookmarkUaMode": {
+    "message": "UA モード"
+  },
+  "bookmarkDragFilled": {
+    "message": "リンクが検出され、入力されました。"
+  }
+}

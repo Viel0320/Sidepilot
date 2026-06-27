@@ -1,0 +1,55 @@
+name: PR Dist Package
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-dist:
+    name: Build dist package
+    runs-on: ubuntu-latest
+
+    steps:
+      # Source Checkout (Use the exact pull request merge/ref snapshot so the uploaded dist package matches the code GitHub is validating.)
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Node Runtime Setup (Honor package-lock.json and package.json engines while caching npm downloads for repeat pull request builds.)
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      # Dependency Install (Use npm ci so pull request builds fail when package-lock.json and package.json drift.)
+      - name: Install dependencies
+        run: npm ci
+
+      # Extension Verification Build (Run the project verification gate because it compiles TypeScript, builds Vite dist, and checks manifest-referenced artifacts.)
+      - name: Verify extension package
+        run: npm run verify
+
+      # Pull Request Artifact Identity (Combine the repository VERSION file with the current commit hash so review artifacts are traceable without publishing a release.)
+      - name: Prepare artifact metadata
+        id: artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="$(tr -d '[:space:]' < VERSION)"
+          SHORT_SHA="${GITHUB_SHA::7}"
+          echo "name=sidepilot-dist-${VERSION}-${SHORT_SHA}" >> "$GITHUB_OUTPUT"
+
+      # Pull Request Dist Archive (Package dist with the top-level dist directory preserved so review downloads match release layout.)
+      - name: Package dist zip
+        run: zip -r "${{ steps.artifact.outputs.name }}.zip" dist
+
+      # Pull Request Dist Artifact (Expose the generated dist archive for review without committing build output to source control.)
+      - name: Upload dist artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ steps.artifact.outputs.name }}.zip
+          if-no-files-found: error
+          retention-days: 14

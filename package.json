@@ -1,0 +1,24 @@
+{
+  "name": "sidepilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript-backed verification entry for the SidePilot Chrome extension.",
+  "type": "module",
+  "scripts": {
+    "sync:version": "node scripts/sync-version.mjs",
+    "predev": "npm run sync:version",
+    "build": "vite build",
+    "prebuild": "npm run sync:version",
+    "dev": "node scripts/dev-extension.mjs",
+    "preverify": "npm run sync:version",
+    "verify": "node scripts/verify-project.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.4.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  }
+}

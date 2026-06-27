@@ -1,0 +1,587 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "Un espace de travail Chrome en panneau lateral pour les notes de page et les captures rapides."
+  },
+  "actionDefaultTitle": {
+    "message": "Ouvrir SidePilot"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "Afficher ou masquer le panneau lateral SidePilot"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "Enregistrer le texte selectionne sur la page actuelle"
+  },
+  "bookmarkRailLabel": {
+    "message": "Barre de signets"
+  },
+  "addBookmark": {
+    "message": "Ajouter un signet"
+  },
+  "allBookmarks": {
+    "message": "Tous les favoris"
+  },
+  "toolsMenu": {
+    "message": "Menu des outils"
+  },
+  "settings": {
+    "message": "Parametres"
+  },
+  "languageMenuTitle": {
+    "message": "Langue"
+  },
+  "languageAuto": {
+    "message": "Auto"
+  },
+  "languageZhCn": {
+    "message": "Chinois simplifie"
+  },
+  "languageZhHk": {
+    "message": "Chinois traditionnel (Hong Kong)"
+  },
+  "languageZhTw": {
+    "message": "Chinois traditionnel (Taiwan)"
+  },
+  "languageEn": {
+    "message": "Anglais"
+  },
+  "languageJa": {
+    "message": "Japonais"
+  },
+  "languageFr": {
+    "message": "Francais"
+  },
+  "languageDe": {
+    "message": "Allemand"
+  },
+  "languageRu": {
+    "message": "Russe"
+  },
+  "languageEs": {
+    "message": "Espagnol"
+  },
+  "languagePt": {
+    "message": "Portugais"
+  },
+  "closeCurrentPage": {
+    "message": "Fermer la page actuelle"
+  },
+  "reload": {
+    "message": "Recharger"
+  },
+  "copyLink": {
+    "message": "Copier le lien"
+  },
+  "openMainWindow": {
+    "message": "Ouvrir dans la fenetre principale"
+  },
+  "toggleUaDesktop": {
+    "message": "Passer en mode bureau"
+  },
+  "toggleUaMobile": {
+    "message": "Passer en mode mobile"
+  },
+  "diagnose": {
+    "message": "Diagnostiquer"
+  },
+  "configureShortcuts": {
+    "message": "Raccourcis clavier"
+  },
+  "linkPreview": {
+    "message": "Apercu du lien"
+  },
+  "waitingForLink": {
+    "message": "En attente du lien"
+  },
+  "dropLink": {
+    "message": "Deposer un lien"
+  },
+  "supportHttpHttps": {
+    "message": "Prend en charge les pages http et https"
+  },
+  "dropMessageDefault": {
+    "message": "Deposez un lien Web ici. S il est valide, il s ouvrira dans le panneau lateral."
+  },
+  "mobile": {
+    "message": "Mobile"
+  },
+  "desktop": {
+    "message": "Bureau"
+  },
+  "viewerModeTitleDefault": {
+    "message": "Mode User-Agent actuel"
+  },
+  "mobileUaTitle": {
+    "message": "Les pages sont actuellement demandees avec un User-Agent mobile"
+  },
+  "desktopUaTitle": {
+    "message": "Les pages sont actuellement demandees avec un User-Agent bureau"
+  },
+  "linkViewerWindowTitle": {
+    "message": "Fenetre d apercu du lien"
+  },
+  "pageNote": {
+    "message": "Note de page"
+  },
+  "autoSave": {
+    "message": "Enregistrement auto"
+  },
+  "notePlaceholder": {
+    "message": "Notez des decisions, taches ou idees"
+  },
+  "captureSelection": {
+    "message": "Capturer la selection"
+  },
+  "saveAsItem": {
+    "message": "Enregistrer comme element"
+  },
+  "captures": {
+    "message": "Boite de collecte"
+  },
+  "searchCaptures": {
+    "message": "Rechercher dans la boite de collecte"
+  },
+  "searchPlaceholder": {
+    "message": "Rechercher un titre, un lien ou du contenu"
+  },
+  "open": {
+    "message": "Ouvrir"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "editBookmark": {
+    "message": "Modifier le signet"
+  },
+  "deleteBookmark": {
+    "message": "Supprimer le signet"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "bookmarkName": {
+    "message": "Nom du signet"
+  },
+  "bookmarkUrl": {
+    "message": "Lien"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "Laisser vide pour recuperer automatiquement"
+  },
+  "confirmAdd": {
+    "message": "Confirmer l ajout"
+  },
+  "loadingDiagnosis": {
+    "message": "Chargement du diagnostic"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "waitingDiagnosis": {
+    "message": "En attente du diagnostic"
+  },
+  "saved": {
+    "message": "Enregistre"
+  },
+  "saving": {
+    "message": "Enregistrement"
+  },
+  "savedNewItem": {
+    "message": "Nouvel element enregistre"
+  },
+  "capturing": {
+    "message": "Capture en cours"
+  },
+  "selectedTextSaved": {
+    "message": "Texte selectionne enregistre"
+  },
+  "noCopyableLink": {
+    "message": "Aucun lien a copier"
+  },
+  "linkCopied": {
+    "message": "Lien copie"
+  },
+  "copyFailed": {
+    "message": "Echec de la copie"
+  },
+  "noContent": {
+    "message": "Aucun contenu"
+  },
+  "savedAsItem": {
+    "message": "Enregistre comme element"
+  },
+  "saveChanges": {
+    "message": "Enregistrer les modifications"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "Vous pouvez saisir seulement un lien. Le titre et l icone seront recuperes automatiquement."
+  },
+  "editBookmarkHint": {
+    "message": "Modification d un signet existant. L enregistrement conservera sa position dans la barre des signets."
+  },
+  "savingBookmarkEdit": {
+    "message": "Enregistrement des modifications du signet."
+  },
+  "addingBookmark": {
+    "message": "Ajout du signet."
+  },
+  "fetchingBookmarkMeta": {
+    "message": "Recuperation du titre et de l icone de la page."
+  },
+  "bookmarkUpdated": {
+    "message": "Signet mis a jour"
+  },
+  "bookmarkAdded": {
+    "message": "Signet ajoute"
+  },
+  "autoFetchFailed": {
+    "message": "Recuperation automatique echouee: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "Ouverture du signet"
+  },
+  "bookmarkOpened": {
+    "message": "Signet ouvert"
+  },
+  "noOpenPage": {
+    "message": "Aucune page ouverte"
+  },
+  "diagnosingCurrentPage": {
+    "message": "Diagnostic de la page actuelle..."
+  },
+  "diagnosisComplete": {
+    "message": "Diagnostic termine"
+  },
+  "diagnosisFailed": {
+    "message": "Diagnostic echoue"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "Diagnostic echoue: $message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "Mode mobile active"
+  },
+  "switchedDesktop": {
+    "message": "Mode bureau active"
+  },
+  "ready": {
+    "message": "Pret"
+  },
+  "webpage": {
+    "message": "Page Web"
+  },
+  "yes": {
+    "message": "Oui"
+  },
+  "no": {
+    "message": "Non"
+  },
+  "hit": {
+    "message": "Trouve"
+  },
+  "miss": {
+    "message": "Non trouve"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "URL demandee"
+  },
+  "diagnosisFinalUrl": {
+    "message": "URL finale"
+  },
+  "diagnosisRawIframe": {
+    "message": "Liste blanche iframe brute"
+  },
+  "diagnosisStatus": {
+    "message": "Etat"
+  },
+  "diagnosisSuccess": {
+    "message": "Succes"
+  },
+  "diagnosisRedirected": {
+    "message": "Redirection"
+  },
+  "diagnosisElapsed": {
+    "message": "Temps ecoule"
+  },
+  "diagnosisTitle": {
+    "message": "Titre"
+  },
+  "diagnosisError": {
+    "message": "Erreur"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "En-tetes de reponse cles (reponse brute du fetch de diagnostic, pas forcement la reponse modifiee pour l iframe):"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- Aucun en-tete de reponse cle lu"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "Risques d integration:"
+  },
+  "diagnosisDnr": {
+    "message": "Diagnostic des correspondances DNR:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "Observations des requetes document:"
+  },
+  "diagnosisSuggestion": {
+    "message": "Suggestion:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- Aucune suggestion automatique"
+  },
+  "diagnosisSessionRules": {
+    "message": "Regles de session actuelles:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- Aucune regle de session SidePilot trouvee"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- Cette adresse est dans la liste blanche iframe brute. SidePilot ignorera la modification des en-tetes de restriction d integration; le UA mobile/bureau choisi reste actif."
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- Ce diagnostic n a observe que le fetch/xmlhttprequest de diagnostic, sans requete document main_frame/sub_frame de l iframe. Rouvrez ou rechargez la page, puis relancez le diagnostic."
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- Ce site peut charger l etat connecte via un Service Worker. Ajoutez ou modifiez ce site comme favori, reglez le mode d ouverture sur Recharger sans SW, puis rouvrez-le."
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- Les requetes document et les regles de compatibilite d integration ont correspondu. Si la page reste vide, verifiez d abord les scripts du site, les API connectees ou les ressources chargees ensuite."
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- Impossible de lire les correspondances de regles$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- Regles SidePilot recemment declenchees: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- Aucune correspondance recente de regle SidePilot detectee"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- Regle de compatibilite d integration: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- Regle UA mobile: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- Inspection depuis: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- Requetes recemment correspondantes:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- Aucun evenement onRuleMatchedDebug recu. La page n a peut-etre pas encore ete rechargee, ou le navigateur actuel n expose pas les evenements de debogage."
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- Lecture echouee: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- Aucune requete document meme origine observee"
+  },
+  "dropCheckLink": {
+    "message": "Relachez pour verifier si le lien est valide."
+  },
+  "dropReplaceCurrent": {
+    "message": "Vous pouvez deposer un nouveau lien pour remplacer la page actuelle."
+  },
+  "invalidLink": {
+    "message": "Lien invalide"
+  },
+  "releaseToOpenLink": {
+    "message": "Relachez pour ouvrir le lien"
+  },
+  "openingNewLink": {
+    "message": "Ouverture du nouveau lien"
+  },
+  "newLinkOpened": {
+    "message": "Nouveau lien ouvert"
+  },
+  "openFailed": {
+    "message": "Ouverture echouee"
+  },
+  "dropInPreviewOnly": {
+    "message": "Deposez le lien dans la zone d apercu du lien."
+  },
+  "preparingOpen": {
+    "message": "Preparation de l ouverture"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "Traitement des restrictions d integration courantes et chargement de la page."
+  },
+  "opening": {
+    "message": "Ouverture"
+  },
+  "stillLoading": {
+    "message": "Chargement en cours"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "Si la page reste vide longtemps, le site cible bloque peut-etre encore l integration tierce. Vous pouvez l ouvrir dans un nouvel onglet."
+  },
+  "rawIframeOpening": {
+    "message": "Ce site est dans la liste blanche iframe brute et s ouvre sans modifier les en-tetes de restriction d integration."
+  },
+  "legalOpening": {
+    "message": "Le lien est valide et s ouvre dans le panneau lateral. Certains sites peuvent encore bloquer l integration avec des scripts."
+  },
+  "staleWorkerFallback": {
+    "message": "L arriere-plan de l extension est encore une ancienne version. Rechargez l extension dans chrome://extensions/. Tentative d ouverture directe pour l instant."
+  },
+  "restored": {
+    "message": "Restaure"
+  },
+  "restoreHint": {
+    "message": "Dernier lien ouvert restaure. Certains sites peuvent encore bloquer l integration avec des scripts."
+  },
+  "restoreFailed": {
+    "message": "Restauration echouee"
+  },
+  "closedPage": {
+    "message": "Page actuelle fermee"
+  },
+  "refreshed": {
+    "message": "Recharge"
+  },
+  "refreshFailed": {
+    "message": "Rechargement echoue"
+  },
+  "noPage": {
+    "message": "Aucune page"
+  },
+  "reloading": {
+    "message": "Rechargement"
+  },
+  "opened": {
+    "message": "Ouvert"
+  },
+  "loadComplete": {
+    "message": "Chargement termine"
+  },
+  "loadCompleteHint": {
+    "message": "La zone de navigation a recu le signal de fin de chargement. Si le contenu reste vide, les scripts du site, l etat connecte ou le domaine apres redirection bloquent generalement encore l integration."
+  },
+  "validationNoLink": {
+    "message": "Aucun lien lu. Deposez un lien de page Web."
+  },
+  "validationLinkTooLong": {
+    "message": "Le lien est trop long pour etre ouvert en toute securite."
+  },
+  "validationBadFormat": {
+    "message": "Le format du lien est incorrect. Verifiez qu il s agit d une URL complete."
+  },
+  "validationHttpOnly": {
+    "message": "Seuls les liens http ou https sont pris en charge."
+  },
+  "validationNoHostname": {
+    "message": "Le lien ne contient pas de nom d hote valide."
+  },
+  "validationNoCredentials": {
+    "message": "Les liens contenant un nom d utilisateur ou un mot de passe ne sont pas pris en charge."
+  },
+  "ariaOpenBookmark": {
+    "message": "Ouvrir le signet: $title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "Aucun element correspondant"
+  },
+  "emptyNoCaptures": {
+    "message": "Aucune capture pour le moment"
+  },
+  "noteKind": {
+    "message": "Note"
+  },
+  "noSource": {
+    "message": "Aucune source"
+  },
+  "operationFailed": {
+    "message": "Operation echouee"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "Autorisez les donnees de navigation pour utiliser No SW reload."
+  },
+  "contextMenuCaptureSelection": {
+    "message": "Enregistrer la selection dans SidePilot"
+  },
+  "selectionCaptureBlocked": {
+    "message": "La page actuelle n autorise pas la capture de selection par l extension."
+  },
+  "noSelectedText": {
+    "message": "Aucun texte selectionne sur la page actuelle."
+  },
+  "untitledPage": {
+    "message": "Page sans titre"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "Ouvrir dans la fenetre principale"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "Rechargement sans SW"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "Ouvrir dans une fenetre laterale"
+  },
+  "openedInSideWindow": {
+    "message": "Ouvert dans une fenetre laterale."
+  },
+  "requestTimeout": {
+    "message": "Requete expiree"
+  },
+  "bookmarkOpenMode": {
+    "message": "Mode d’ouverture"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "Ouvrir dans le panneau latéral"
+  },
+  "bookmarkUaMode": {
+    "message": "Mode UA"
+  },
+  "bookmarkDragFilled": {
+    "message": "Lien détecté et rempli avec succès."
+  }
+}

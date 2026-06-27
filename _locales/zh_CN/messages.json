@@ -1,0 +1,589 @@
+{
+  "extensionName": {
+    "message": "SidePilot"
+  },
+  "extensionDescription": {
+    "message": "专注于页面笔记和快速摘录的 Chrome 侧边栏工作区。"
+  },
+  "actionDefaultTitle": {
+    "message": "打开 SidePilot"
+  },
+  "commandOpenSidePanelDescription": {
+    "message": "切换 SidePilot 侧边栏"
+  },
+  "commandCaptureSelectionDescription": {
+    "message": "保存当前页面选中的文本"
+  },
+  "bookmarkRailLabel": {
+    "message": "书签切换栏"
+  },
+  "addBookmark": {
+    "message": "添加书签"
+  },
+  "allBookmarks": {
+    "message": "全部书签"
+  },
+  "toolsMenu": {
+    "message": "工具菜单"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "languageMenuTitle": {
+    "message": "语言"
+  },
+  "languageAuto": {
+    "message": "自动"
+  },
+  "languageZhCn": {
+    "message": "简体中文"
+  },
+  "languageZhHk": {
+    "message": "繁体中文（香港）"
+  },
+  "languageZhTw": {
+    "message": "繁体中文（台湾）"
+  },
+  "languageEn": {
+    "message": "英语"
+  },
+  "languageJa": {
+    "message": "日语"
+  },
+  "languageFr": {
+    "message": "法语"
+  },
+  "languageDe": {
+    "message": "德语"
+  },
+  "languageRu": {
+    "message": "俄语"
+  },
+  "languageEs": {
+    "message": "西班牙语"
+  },
+  "languagePt": {
+    "message": "葡萄牙语"
+  },
+  "closeCurrentPage": {
+    "message": "关闭当前页面"
+  },
+  "reload": {
+    "message": "刷新"
+  },
+  "copyLink": {
+    "message": "复制链接"
+  },
+  "openMainWindow": {
+    "message": "在主窗口打开"
+  },
+  "toggleUaDesktop": {
+    "message": "切换为桌面端"
+  },
+  "toggleUaMobile": {
+    "message": "切换为移动端"
+  },
+  "diagnose": {
+    "message": "诊断"
+  },
+  "configureShortcuts": {
+    "message": "快捷键设置"
+  },
+  "linkPreview": {
+    "message": "链接侧览"
+  },
+  "waitingForLink": {
+    "message": "等待链接"
+  },
+  "dropLink": {
+    "message": "拖入链接"
+  },
+  "supportHttpHttps": {
+    "message": "支持 http 和 https 页面"
+  },
+  "dropMessageDefault": {
+    "message": "把网页链接拖到这里，合法后会在侧边栏内打开。"
+  },
+  "mobile": {
+    "message": "移动端"
+  },
+  "desktop": {
+    "message": "桌面端"
+  },
+  "viewerModeTitleDefault": {
+    "message": "当前 User-Agent 模式"
+  },
+  "mobileUaTitle": {
+    "message": "当前以移动端 User-Agent 请求页面"
+  },
+  "desktopUaTitle": {
+    "message": "当前以桌面端 User-Agent 请求页面"
+  },
+  "linkViewerWindowTitle": {
+    "message": "链接侧览窗口"
+  },
+  "pageNote": {
+    "message": "页面笔记"
+  },
+  "autoSave": {
+    "message": "自动保存"
+  },
+  "notePlaceholder": {
+    "message": "记录判断、待办或灵感"
+  },
+  "captureSelection": {
+    "message": "捕获选中"
+  },
+  "saveAsItem": {
+    "message": "保存为条目"
+  },
+  "captures": {
+    "message": "收集箱"
+  },
+  "searchCaptures": {
+    "message": "搜索收集箱"
+  },
+  "searchPlaceholder": {
+    "message": "搜索标题、链接或内容"
+  },
+  "open": {
+    "message": "打开"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "editBookmark": {
+    "message": "编辑书签"
+  },
+  "deleteBookmark": {
+    "message": "删除书签"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "bookmarkName": {
+    "message": "书签名"
+  },
+  "bookmarkUrl": {
+    "message": "链接"
+  },
+  "bookmarkNamePlaceholder": {
+    "message": "留空则自动获取"
+  },
+  "confirmAdd": {
+    "message": "确认添加"
+  },
+  "loadingDiagnosis": {
+    "message": "加载诊断"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "waitingDiagnosis": {
+    "message": "等待诊断"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "saving": {
+    "message": "保存中"
+  },
+  "savedNewItem": {
+    "message": "已保存新条目"
+  },
+  "capturing": {
+    "message": "捕获中"
+  },
+  "selectedTextSaved": {
+    "message": "选中文本已保存"
+  },
+  "noCopyableLink": {
+    "message": "没有可复制的链接"
+  },
+  "linkCopied": {
+    "message": "链接已复制"
+  },
+  "copyFailed": {
+    "message": "复制失败"
+  },
+  "noContent": {
+    "message": "没有内容"
+  },
+  "savedAsItem": {
+    "message": "已保存为条目"
+  },
+  "saveChanges": {
+    "message": "保存修改"
+  },
+  "bookmarkAutoMetaHint": {
+    "message": "只填写链接也可以，标题和图标会自动获取。"
+  },
+  "editBookmarkHint": {
+    "message": "正在编辑现有书签，保存后会保留它在书签栏中的位置。"
+  },
+  "savingBookmarkEdit": {
+    "message": "正在保存书签修改。"
+  },
+  "addingBookmark": {
+    "message": "正在添加书签。"
+  },
+  "fetchingBookmarkMeta": {
+    "message": "正在获取网页标题和图标。"
+  },
+  "bookmarkUpdated": {
+    "message": "书签已更新"
+  },
+  "bookmarkAdded": {
+    "message": "书签已添加"
+  },
+  "autoFetchFailed": {
+    "message": "自动获取失败：$message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "openingBookmark": {
+    "message": "正在打开书签"
+  },
+  "bookmarkOpened": {
+    "message": "书签已打开"
+  },
+  "noOpenPage": {
+    "message": "当前没有打开页面"
+  },
+  "diagnosingCurrentPage": {
+    "message": "正在诊断当前页面..."
+  },
+  "diagnosisComplete": {
+    "message": "诊断完成"
+  },
+  "diagnosisFailed": {
+    "message": "诊断失败"
+  },
+  "diagnosisFailedWithMessage": {
+    "message": "诊断失败：$message$",
+    "placeholders": {
+      "message": {
+        "content": "$1"
+      }
+    }
+  },
+  "switchedMobile": {
+    "message": "已切换为移动端"
+  },
+  "switchedDesktop": {
+    "message": "已切换为桌面端"
+  },
+  "ready": {
+    "message": "准备就绪"
+  },
+  "webpage": {
+    "message": "网页"
+  },
+  "yes": {
+    "message": "是"
+  },
+  "no": {
+    "message": "否"
+  },
+  "hit": {
+    "message": "已命中"
+  },
+  "miss": {
+    "message": "未命中"
+  },
+  "diagnosisRequestedUrl": {
+    "message": "请求地址"
+  },
+  "diagnosisFinalUrl": {
+    "message": "最终地址"
+  },
+  "diagnosisRawIframe": {
+    "message": "原样加载白名单"
+  },
+  "diagnosisStatus": {
+    "message": "状态"
+  },
+  "diagnosisSuccess": {
+    "message": "成功"
+  },
+  "diagnosisRedirected": {
+    "message": "跳转"
+  },
+  "diagnosisElapsed": {
+    "message": "耗时"
+  },
+  "diagnosisTitle": {
+    "message": "标题"
+  },
+  "diagnosisError": {
+    "message": "错误"
+  },
+  "diagnosisHeadersTitle": {
+    "message": "关键响应头（诊断 fetch 的原始响应，不代表 iframe 实际加载时已修改后的响应）:"
+  },
+  "diagnosisNoKeyHeaders": {
+    "message": "- 未读取到关键响应头"
+  },
+  "diagnosisEmbeddingRisk": {
+    "message": "嵌入风险:"
+  },
+  "diagnosisDnr": {
+    "message": "DNR 命中诊断:"
+  },
+  "diagnosisFrameRequests": {
+    "message": "文档请求观测:"
+  },
+  "diagnosisSuggestion": {
+    "message": "建议:"
+  },
+  "diagnosisNoSuggestion": {
+    "message": "- 暂无自动建议"
+  },
+  "diagnosisSessionRules": {
+    "message": "当前会话规则:"
+  },
+  "diagnosisNoSessionRules": {
+    "message": "- 未发现 SidePilot 会话规则"
+  },
+  "diagnosisRawIframeSuggestion": {
+    "message": "- 该地址命中原样加载白名单，SidePilot 会跳过嵌入限制响应头修改；用户选择的移动端/桌面端 UA 仍会生效。"
+  },
+  "diagnosisOnlyProbeSuggestion": {
+    "message": "- 本次诊断只观测到诊断 fetch/xmlhttprequest，没有观测到 iframe 的 main_frame/sub_frame 文档请求。请重新打开或刷新该页面后再诊断。"
+  },
+  "diagnosisSwSuggestion": {
+    "message": "- 该站点可能由 Service Worker 接管登录态加载。请添加或编辑该站点书签，将打开方式设为无 SW 重载后重新打开。"
+  },
+  "diagnosisRulesHitSuggestion": {
+    "message": "- 文档请求和去嵌入限制规则已命中；如果页面仍空白，优先排查站点脚本、登录态接口或后续资源加载。"
+  },
+  "diagnosisUnableMatchedRules": {
+    "message": "- 无法读取规则命中$reason$",
+    "placeholders": {
+      "reason": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentRules": {
+    "message": "- 最近命中的 SidePilot 规则: $ids$",
+    "placeholders": {
+      "ids": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoRecentRules": {
+    "message": "- 最近没有检测到 SidePilot 规则命中"
+  },
+  "diagnosisFrameCompatibilityRule": {
+    "message": "- 去嵌入限制规则: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisMobileUaRule": {
+    "message": "- 移动端 UA 规则: $status$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisInspectSince": {
+    "message": "- 检查起点: $time$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisRecentMatchedRequests": {
+    "message": "- 最近命中请求:"
+  },
+  "diagnosisNoMatchedDebugEvents": {
+    "message": "- 未收到 onRuleMatchedDebug 事件，可能是页面尚未重新加载，或当前浏览器未开放调试事件。"
+  },
+  "diagnosisRuleReadFailed": {
+    "message": "- 读取失败: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "diagnosisNoFrameRequests": {
+    "message": "- 没有观测到同源文档请求"
+  },
+  "dropCheckLink": {
+    "message": "松开后会先检查链接是否合法。"
+  },
+  "dropReplaceCurrent": {
+    "message": "可以继续拖入新的链接替换当前页面。"
+  },
+  "invalidLink": {
+    "message": "链接无效"
+  },
+  "releaseToOpenLink": {
+    "message": "松开以打开链接"
+  },
+  "openingNewLink": {
+    "message": "正在打开新链接"
+  },
+  "newLinkOpened": {
+    "message": "新链接已打开"
+  },
+  "openFailed": {
+    "message": "打开失败"
+  },
+  "dropInPreviewOnly": {
+    "message": "请把链接拖到链接侧览区域。"
+  },
+  "preparingOpen": {
+    "message": "准备打开"
+  },
+  "preparingEmbedAndLoading": {
+    "message": "正在处理常见嵌入限制并加载页面。"
+  },
+  "opening": {
+    "message": "正在打开"
+  },
+  "stillLoading": {
+    "message": "仍在加载"
+  },
+  "longBlankMaybeBlocked": {
+    "message": "如果页面长时间空白，可能是目标站点仍阻止第三方嵌入。可用新标签打开。"
+  },
+  "rawIframeOpening": {
+    "message": "该站点命中原样加载白名单，正在不修改嵌入限制响应头的情况下打开。"
+  },
+  "legalOpening": {
+    "message": "链接合法，正在侧边栏内打开。少数站点仍可能用脚本阻止嵌入。"
+  },
+  "staleWorkerFallback": {
+    "message": "扩展后台仍是旧版本：请在 chrome://extensions/ 重新加载扩展。当前会先尝试直接打开。"
+  },
+  "restored": {
+    "message": "已恢复"
+  },
+  "restoreHint": {
+    "message": "已恢复上次打开的链接。少数站点仍可能用脚本阻止嵌入。"
+  },
+  "restoreFailed": {
+    "message": "恢复失败"
+  },
+  "closedPage": {
+    "message": "已关闭当前页面"
+  },
+  "refreshed": {
+    "message": "已刷新"
+  },
+  "refreshFailed": {
+    "message": "刷新失败"
+  },
+  "noPage": {
+    "message": "没有页面"
+  },
+  "reloading": {
+    "message": "正在重载"
+  },
+  "opened": {
+    "message": "已打开"
+  },
+  "loadComplete": {
+    "message": "加载完成"
+  },
+  "loadCompleteHint": {
+    "message": "浏览区已收到加载完成信号。若内容仍为空白，通常是站点脚本、登录态或重定向后的域名继续阻止嵌入。"
+  },
+  "validationNoLink": {
+    "message": "没有读取到链接，请拖入网页链接。"
+  },
+  "validationLinkTooLong": {
+    "message": "链接过长，无法安全打开。"
+  },
+  "validationBadFormat": {
+    "message": "链接格式不正确，请检查是否是完整的网址。"
+  },
+  "validationHttpOnly": {
+    "message": "仅支持 http 或 https 链接。"
+  },
+  "validationNoHostname": {
+    "message": "链接缺少有效域名。"
+  },
+  "validationNoCredentials": {
+    "message": "不支持包含账号或密码的链接。"
+  },
+  "ariaOpenBookmark": {
+    "message": "打开书签：$title$",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "emptyNoMatches": {
+    "message": "没有匹配条目"
+  },
+  "emptyNoCaptures": {
+    "message": "暂无收集内容"
+  },
+  "noteKind": {
+    "message": "笔记"
+  },
+  "noSource": {
+    "message": "无来源"
+  },
+  "operationFailed": {
+    "message": "操作失败"
+  },
+  "serviceWorkerRecoveryPermissionDenied": {
+    "message": "需要授予浏览数据权限后才能使用无 SW 重载。"
+  },
+  "contextMenuCaptureSelection": {
+    "message": "保存选中内容到 SidePilot"
+  },
+  "selectionCaptureBlocked": {
+    "message": "当前页面不允许扩展捕获选中内容。"
+  },
+  "noSelectedText": {
+    "message": "当前页面没有选中文本。"
+  },
+  "untitledPage": {
+    "message": "未命名页面"
+  },
+  "siteBlacklistModeOpenInMainWindow": {
+    "message": "在主窗口打开"
+  },
+  "siteBlacklistModeNoSwReload": {
+    "message": "无 SW 重载"
+  },
+  "siteBlacklistModeOpenInSideWindow": {
+    "message": "在独立窗口打开",
+    "description": "Label Content Update (Change side window label to independent window to match behavior) - Updated message from '在侧边窗口打开' to '在独立窗口打开' to match popup window behavior."
+  },
+  "openedInSideWindow": {
+    "message": "已在独立窗口打开。",
+    "description": "Notification Content Update (Change side window state notification to independent window) - Updated message from '已在侧边窗口打开。' to '已在独立窗口打开。' to match popup window behavior."
+  },
+  "requestTimeout": {
+    "message": "请求超时"
+  },
+  "bookmarkOpenMode": {
+    "message": "打开方式"
+  },
+  "bookmarkOpenModeSidePanel": {
+    "message": "在侧边栏打开"
+  },
+  "bookmarkUaMode": {
+    "message": "UA 模式"
+  },
+  "bookmarkDragFilled": {
+    "message": "已成功检测并填入链接。"
+  }
+}
